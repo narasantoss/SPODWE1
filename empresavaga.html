@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Cadastro de Vaga - EmpregaElas" />
+    <title>Cadastro de vaga - EmpregaElas</title>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body class="f body-roxo-medio">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="areaemp.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav me-auto d-flex align-items-center ms-md-3">
+                    <li class="nav-item"><a class="nav-link" href="areaemp.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vagas.html">Vagas de emprego</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html">Para empresas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quem.html">Quem somos</a></li>
+                </ul>
+                <div class="dropdown text-end ms-auto mt-3 mt-md-0">
+                    <a href="#" class="d-block link-body-emphasis text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="imgs/cliente.jpg" alt="Perfil" width="36" height="36" class="rounded-circle border border-white">
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-custom shadow">
+                        <li><a class="dropdown-item" href="perfilemp.html">Configurações</a></li>
+                        <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+                        <li><a class="dropdown-item" href="empresavaga.html">Cadastrar vaga</a></li>
+                        <li><a class="dropdown-item" href="vagascadastradas.html">Vagas cadastradas</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-pink" href="index.html">Sair</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="main-cadastro-vaga py-4">
+    <div class="container container-cadastro-vaga">
+        <div class="modal-content rounded-4 shadow p-2 modal-custom-theme">
+            <div class="modal-header border-bottom border-secondary position-relative justify-content-center p-3">
+                <div class="text-center w-100">
+                    <div class="mb-3">
+                        <a href="vagascadastradas.html" class="btn btn-outline-light btn-sm px-4 py-2 fw-bold btn-outline-pink">
+                            <i class="bi bi-list-task me-1"></i> Acessar vagas cadastradas
+                        </a>
+                    </div>
+                    <h4 class="modal-title fw-bold text-white text-center">Cadastrar nova vaga</h4>
+                    <p class="small text-light opacity-75 mb-0">Preencha as informações da oportunidade para publicação imediata</p>
+                </div>
+            </div>
+            <form action="#" method="POST" class="modal-body p-4" onsubmit="event.preventDefault(); alert('Vaga cadastrada com sucesso!');">
+                <div class="mb-4">
+                    <label class="form-label text-white fw-bold small">Título da vaga</label>
+                    <input type="text" class="form-control form-control-dark" placeholder="Ex: Monitora de teleatendimento, Desenvolvedora Frontend Jr..." required>
+                </div>
+                <div class="row g-3 mb-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <div class="box-info-purple">
+                            <small class="text-light opacity-75 d-block mb-1">Salário</small>
+                            <input type="text" class="form-control form-control-sm form-control-dark text-center" placeholder="Ex: R$ 2.500,00" required>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="box-info-purple">
+                            <small class="text-light opacity-75 d-block mb-1">Modalidade</small>
+                            <select class="form-select form-select-sm form-control-dark text-center" required>
+                                <option value="Presencial">Presencial</option>
+                                <option value="Híbrido">Híbrido</option>
+                                <option value="Remoto">Remoto</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="box-info-purple">
+                            <small class="text-light opacity-75 d-block mb-1">Data de publicação</small>
+                            <input type="text" class="form-control form-control-sm form-control-dark text-center" value="20/10/2026" readonly>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="box-info-purple">
+                            <small class="text-light opacity-75 d-block mb-1">Experiência</small>
+                            <select class="form-select form-select-sm form-control-dark text-center" required>
+                                <option value="Sem experiência">Sem experiência</option>
+                                <option value="Até 6 meses">Até 6 meses</option>
+                                <option value="1 a 2 anos">1 a 2 anos</option>
+                                <option value="Acima de 2 anos">Acima de 2 anos</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label text-white fw-bold small">📍 Localização / Endereço</label>
+                    <input type="text" class="form-control form-control-dark" placeholder="Ex: Rua Yoshio Takata, Vila Água Funda - São Paulo, SP" required>
+                </div>
+                <h5 class="fw-bold border-bottom border-secondary pb-2 mb-2 text-pink">Sobre a empresa</h5>
+                <div class="mb-4">
+                    <textarea class="form-control form-control-dark" rows="3" placeholder="Descreva brevemente a cultura da empresa, valores e ambiente inclusivo..." required></textarea>
+                </div>
+                <h5 class="fw-bold border-bottom border-secondary pb-2 mb-2 text-pink">Sobre a vaga</h5>
+                <div class="mb-4">
+                    <textarea class="form-control form-control-dark" rows="3" placeholder="Descreva as principais atribuições e responsabilidades do cargo..." required></textarea>
+                </div>
+                <h5 class="fw-bold border-bottom border-secondary pb-2 mb-2 text-pink">O que a empresa pede</h5>
+                <div class="mb-4">
+                    <textarea class="form-control form-control-dark" rows="3" placeholder="Insira os requisitos separando por linhas (Ex: Ensino médio completo, Conhecimento em Excel...)" required></textarea>
+                </div>
+                <h5 class="fw-bold border-bottom border-secondary pb-2 mb-2 text-pink">Benefícios oferecidos</h5>
+                <div class="mb-4">
+                    <input type="text" class="form-control form-control-dark" placeholder="Ex: Vale-alimentação, Convênio médico, Vale-transporte (separados por vírgula)" required>
+                </div>
+                <div class="p-3 rounded border text-center mt-4 box-cv-upload">
+                    <button type="submit" class="btn btn-pink px-5 py-2 fw-bold btn-publicar-vaga">
+                        <i class="bi bi-check-circle me-1"></i> Publicar vaga
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+  <div class="me-auto footer-brand-container">
+    <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+      <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+      <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+    </a>
+    <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+    <div class="d-flex gap-3 fs-5">
+      <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+    </div>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para candidatos</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+      <li class="nav-item mb-1"><a href="perfilemp.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+      <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para empresas</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="empresavaga.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+      <li class="nav-item mb-1"><a href="dashboard.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Institucional</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+      <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+      <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+    </ul>
+  </div>
+  <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+    <div class="text-white-50 small">
+      <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+    </div>
+    <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>Meu perfil</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/sign-in/"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body class="l">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="cliente.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="d-flex gap-2 ms-auto">
+                    <a href="cliente.html" class="btn btn-outline-custom">Voltar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container pt-1 pb-4 my-3 d-flex justify-content-center">
+    <div class="modal-dialog w-100 max-w-800">
+        <div class="modal-content rounded-4 shadow p-4 modal-profile-box">
+            <div class="d-flex justify-content-between align-items-center mb-0">
+                <button type="button" class="btn btn-sm btn-outline-danger rounded-3 fw-semibold d-inline-flex align-items-center btn-delete-account" data-bs-toggle="modal" data-bs-target="#modalExcluirConta">
+                    <i class="bi bi-trash3-fill me-1 icon-trash-align"></i>Excluir conta
+                </button>
+            </div>
+            <div class="text-center mb-2">
+                <h1 class="fw-bold fs-3 text-white">Configurações da conta</h1>
+            </div>
+            <ul class="nav nav-tabs border-bottom-0 justify-content-center gap-2 mb-4" id="settingsTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-bold text-white" id="dados-tab" data-bs-toggle="tab" data-bs-target="#dados-pane" type="button" role="tab">
+                        Dados pessoais & endereço
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-white" id="diversidade-tab" data-bs-toggle="tab" data-bs-target="#diversidade-pane" type="button" role="tab">
+                        Perfil & educação
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-white" id="curriculo-tab" data-bs-toggle="tab" data-bs-target="#curriculo-pane" type="button" role="tab">
+                        Currículo
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content" id="settingsTabsContent">
+                <div class="tab-pane fade show active" id="dados-pane" role="tabpanel">
+                    <form action="#" method="POST">
+                        <div class="text-center mb-4">
+                            <div class="position-relative d-inline-block">
+                                <img src="imgs/cliente.jpg" alt="Foto de perfil" class="rounded-circle border border-2 border-pink profile-avatar">
+                                <label for="uploadFoto" class="btn btn-pink btn-sm rounded-circle position-absolute bottom-0 end-0 p-1" title="Alterar foto">
+                                    <i class="bi bi-camera-fill px-0"></i>
+                                </label>
+                                <input type="file" id="uploadFoto" class="d-none" accept="image/*">
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Nome *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Maria" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Sobrenome *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Silva" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">E-mail *</label>
+                                <input type="email" class="form-control p-2 text-white input-custom-purple" value="maria.silva@email.com" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Celular *</label>
+                                <input type="tel" class="form-control p-2 text-white input-custom-purple" value="(11) 98765-4321" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">CEP *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="01001-000" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Endereço *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Praça da Sé" required />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">Número *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="100" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-white">Complemento</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Apto 42" />
+                            </div>
+                            <div class="col-md-5">
+                                <label class="form-label fw-semibold small text-white">Cidade *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="São Paulo" required />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">Estado *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="SP" maxlength="2" required />
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Salvar dados pessoais
+                        </button>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="diversidade-pane" role="tabpanel">
+                    <form action="#" method="POST">
+                        <div class="p-3 rounded-3 mb-4 box-profile-info">
+                            <p class="text-light opacity-75 small mb-3">
+                                Atualize suas informações de perfil social e nível educacional a qualquer momento para receber vagas e conteúdos adequados ao seu momento profissional.
+                            </p>
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-4">
+                                    <label for="ident" class="form-label fw-semibold small text-white">Identidade de gênero *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="ident">
+                                        <option>Mulher cisgênero</option>
+                                        <option>Mulher transgênero</option>
+                                        <option>Pessoa não binária</option>
+                                        <option>Pessoa sem gênero</option>
+                                        <option>Outra</option>
+                                        <option>Prefiro não responder</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="raca" class="form-label fw-semibold small text-white">Raça/Cor *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="raca">
+                                        <option selected>Parda</option>
+                                        <option>Amarela</option>
+                                        <option>Branca</option>
+                                        <option>Indígena</option>
+                                        <option>Preta</option>
+                                        <option>Prefiro não responder</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-5">
+                                    <label for="nivel" class="form-label fw-semibold small text-white">Nível educacional *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="nivel">
+                                        <option>Ensino médio regular</option>
+                                        <option>Ensino médio técnico/técnico profissionalizante</option>
+                                        <option selected>Ensino superior | Graduação</option>
+                                        <option>Pós-graduação | Especialização / MBA</option>
+                                        <option>Pós-graduação | Mestrado e doutorado</option>
+                                        <option>Outra</option>
+                                        <option>Prefiro não responder</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="deficiencia" class="form-label fw-semibold small text-white">Deficiência *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="deficiencia">
+                                        <option selected>Não tenho deficiência</option>
+                                        <option>Auditiva</option>
+                                        <option>Fala</option>
+                                        <option>Física</option>
+                                        <option>Intelectual</option>
+                                        <option>Múltipla</option>
+                                        <option>Psicossocial</option>
+                                        <option>Visual</option>
+                                        <option>Outras</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="orientacao" class="form-label fw-semibold small text-white">Orientação sexual *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="orientacao">
+                                        <option selected>Heterossexual</option>
+                                        <option>LGBTQIA+</option>
+                                        <option>Prefiro não informar</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Salvar informações de perfil
+                        </button>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="curriculo-pane" role="tabpanel">
+                    <form action="#" method="POST" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-white">Título da sua área de atuação *</label>
+                            <input type="text" class="form-control rounded-3 p-2 text-white input-custom-purple" value="Desenvolvedora Front-End Jr" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-white">Currículo (PDF/DOC) *</label>
+                            <div class="d-flex align-items-center justify-content-between p-2 mb-3 rounded-3 box-file-preview">
+                                <div class="d-flex align-items-center gap-2 text-white small">
+                                    <i class="bi bi-file-earmark-pdf-fill text-pink fs-5 icon-pdf-align"></i>
+                                    <span>curriculo_maria_silva.pdf</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <a href="https://eppg.fgv.br/sites/default/files/teste.pdf" target="_blank" class="btn btn-sm btn-outline-light py-0 px-2" title="Visualizar arquivo">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <label class="form-label fw-semibold small text-light opacity-75 mt-1">Deseja substituir o arquivo atual?</label>
+                            <input type="file" class="form-control rounded-3 p-2 text-white input-custom-purple" accept=".pdf,.doc,.docx" />
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold small text-white">Resumo profissional / Apresentação</label>
+                            <textarea class="form-control rounded-3 p-2 text-white input-custom-purple" rows="4">Estudante de Sistemas de Informação apaixonada por desenvolvimento web, HTML, CSS, Bootstrap e JavaScript. Busco oportunidades na área de tecnologia.</textarea>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Atualizar currículo
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalExcluirConta" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 shadow-lg p-3 modal-delete-content">
+                <div class="modal-body text-center pt-2 pb-3">
+                    <div class="mb-3">
+                        <i class="bi bi-exclamation-triangle-fill text-danger icon-alert-lg"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Tem certeza que deseja excluir sua conta?</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Esta ação apagará permanentemente o seu cadastro, histórico de candidaturas e dados do painel.
+                    </p>
+                </div>
+                <div class="d-flex gap-2 pt-2">
+                    <button type="button" class="btn btn-outline-light w-50 fw-semibold rounded-3" data-bs-dismiss="modal">
+                        Cancelar
+                    </button>
+                    <a href="index.html" class="btn btn-danger w-50 fw-semibold rounded-3 d-flex align-items-center justify-content-center">
+                        Sim, excluir
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<script
+        src="js/bootstrap.bundle.min.js"
+        class="astro-vvvwv3sm"
+></script>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+    <div class="me-auto footer-brand-container">
+        <a href="cliente.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+            <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+        </a>
+        <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+        <div class="d-flex gap-3 fs-5">
+            <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+        </div>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para candidatos</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+            <li class="nav-item mb-1"><a href="cliente.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+            <li class="nav-item mb-1"><a href="minhasvagas.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+            <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para empresas</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Institucional</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+            <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+            <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+        </ul>
+    </div>
+    <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+        <div class="text-white-50 small">
+            <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+        </div>
+        <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>

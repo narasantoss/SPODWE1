@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>Início</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/sign-in/"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body class="l">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="index.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="d-flex gap-2 ms-auto">
+                    <a href="index.html" class="btn btn-outline-custom">Voltar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container pt-4 pb-5">
+    <div class="modal-content rounded-4 shadow p-2 p-md-4 modal-register-box">
+        <h1 class="fw-bold mb-1 fs-2 text-white">Cadastre sua conta agora!</h1>
+        <p class="text-light opacity-75 mb-4">
+            Destaque-se na sua jornada profissional: complete seu cadastro atentamente e abra portas para oportunidades únicas.
+        </p>
+        <form id="formCadastro" action="entrar.html" method="GET" novalidate>
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label for="nome" class="form-label fw-semibold small text-white">Nome *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="nome" name="nome" placeholder="Digite seu nome" required />
+                </div>
+                <div class="col-md-6">
+                    <label for="sobrenome" class="form-label fw-semibold small text-white">Sobrenome *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="sobrenome" name="sobrenome" placeholder="Digite seu sobrenome" required />
+                </div>
+            </div>
+            <div class="row g-3 mb-3">
+                <div class="col-md-3">
+                    <label for="paisDoc" class="form-label fw-semibold small text-white">País | Documento *</label>
+                    <select class="form-select p-2 text-white select-custom-purple" id="paisDoc" name="paisDoc" required>
+                        <option value="Brasil | CPF" selected>Brasil | CPF</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="documento" class="form-label fw-semibold small text-white">Nº do documento *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="documento" name="documento" placeholder="000.000.000-00" maxlength="14" required />
+                </div>
+                <div class="col-md-2">
+                    <label for="codigoDDI" class="form-label fw-semibold small text-white">DDI *</label>
+                    <select class="form-select p-2 text-white select-custom-purple" id="codigoDDI" name="codigoDDI" required>
+                        <option value="+55" selected>+55</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label for="celular" class="form-label fw-semibold small text-white">Celular *</label>
+                    <input type="tel" class="form-control p-2 text-white input-custom-purple" id="celular" name="celular" placeholder="(11) 90000-0000" maxlength="15" required />
+                </div>
+                <div class="col-md-2">
+                    <label for="dataNasc" class="form-label fw-semibold small text-white">Nascimento *</label>
+                    <input type="date" class="form-control p-2 text-white input-custom-purple" id="dataNasc" name="dataNasc" required />
+                </div>
+            </div>
+            <div class="row g-3 mb-3">
+                <div class="col-md-3">
+                    <label for="cep" class="form-label fw-semibold small text-white">CEP *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="cep" name="cep" placeholder="00000-000" maxlength="9" required />
+                </div>
+                <div class="col-md-6">
+                    <label for="endereco" class="form-label fw-semibold small text-white">Endereço *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="endereco" name="endereco" placeholder="Avenida, Rua, Travessa, Bairro" required />
+                </div>
+                <div class="col-md-3">
+                    <label for="numero" class="form-label fw-semibold small text-white">Número *</label>
+                    <input type="number" class="form-control p-2 text-white input-custom-purple" id="numero" name="numero" placeholder="000" min="1" required />
+                </div>
+            </div>
+            <div class="row g-3 mb-3">
+                <div class="col-md-4">
+                    <label for="complemento" class="form-label fw-semibold small text-white">Complemento</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="complemento" name="complemento" placeholder="Bloco, apto, quadra" />
+                </div>
+                <div class="col-md-5">
+                    <label for="cidade" class="form-label fw-semibold small text-white">Cidade *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="cidade" name="cidade" placeholder="Digite sua cidade" required />
+                </div>
+                <div class="col-md-3">
+                    <label for="estado" class="form-label fw-semibold small text-white">Estado (UF) *</label>
+                    <input type="text" class="form-control p-2 text-white input-custom-purple" id="estado" name="estado" placeholder="SP" maxlength="2" required />
+                </div>
+            </div>
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label for="email" class="form-label fw-semibold small text-white">E-mail *</label>
+                    <input type="email" class="form-control p-2 text-white input-custom-purple" id="email" name="email" placeholder="nome@exemplo.com.br" required />
+                </div>
+                <div class="col-md-6">
+                    <label for="confirmarEmail" class="form-label fw-semibold small text-white">Confirme seu e-mail *</label>
+                    <input type="email" class="form-control p-2 text-white input-custom-purple" id="confirmarEmail" name="confirmarEmail" placeholder="nome@exemplo.com.br" required />
+                </div>
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                    <label for="senha" class="form-label fw-semibold small text-white">Senha * (mín. 6 caracteres)</label>
+                    <div class="input-group">
+                        <input type="password" class="form-control p-2 text-white input-password-custom" id="senha" name="senha" placeholder="Digite a senha" minlength="6" required />
+                        <button class="btn btn-eye-toggle" type="button" onclick="alternarSenha('senha', this)"><i class="bi bi-eye"></i></button>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label for="confirmarSenha" class="form-label fw-semibold small text-white">Confirme sua senha *</label>
+                    <div class="input-group">
+                        <input type="password" class="form-control p-2 text-white input-password-custom" id="confirmarSenha" name="confirmarSenha" placeholder="Confirme a senha" minlength="6" required />
+                        <button class="btn btn-eye-toggle" type="button" onclick="alternarSenha('confirmarSenha', this)"><i class="bi bi-eye"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-4">
+                <label class="form-label fw-semibold small text-white d-block">Modalidade de trabalho preferida *</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="modalidade" id="modPresencial" value="Presencial" checked>
+                    <label class="form-check-label small text-light" for="modPresencial">Presencial</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="modalidade" id="modHibrido" value="Híbrido">
+                    <label class="form-check-label small text-light" for="modHibrido">Híbrido</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="modalidade" id="modRemoto" value="Remoto">
+                    <label class="form-check-label small text-light" for="modRemoto">Remoto</label>
+                </div>
+            </div>
+            <div class="p-3 rounded-3 mb-3 box-diversity-info">
+                <p class="text-light opacity-75 mb-3">
+                    Prezamos pela diversidade, por isso, gostaríamos que você nos informasse seu gênero, raça/cor, orientação sexual e se possui alguma deficiência. Caso não queira, selecione “prefiro não responder”.
+                </p>
+                <div class="row g-3 mb-3">
+                    <div class="col-md-4">
+                        <label for="ident" class="form-label fw-semibold small text-white">Identidade de gênero *</label>
+                        <select class="form-select p-2 text-white select-custom-purple" id="ident" name="ident" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Mulher cisgênero">Mulher cisgênero</option>
+                            <option value="Mulher transgênero">Mulher transgênero</option>
+                            <option value="Pessoa não binária">Pessoa não binária</option>
+                            <option value="Pessoa sem gênero">Pessoa sem gênero</option>
+                            <option value="Outra">Outra</option>
+                            <option value="Prefiro não responder">Prefiro não responder</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="raca" class="form-label fw-semibold small text-white">Raça/Cor *</label>
+                        <select class="form-select p-2 text-white select-custom-purple" id="raca" name="raca" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Amarela">Amarela</option>
+                            <option value="Branca">Branca</option>
+                            <option value="Indígena">Indígena</option>
+                            <option value="Parda">Parda</option>
+                            <option value="Preta">Preta</option>
+                            <option value="Prefiro não responder">Prefiro não responder</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="nivel" class="form-label fw-semibold small text-white">Nível educacional *</label>
+                        <select class="form-select p-2 text-white select-custom-purple" id="nivel" name="nivel" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Ensino médio regular">Ensino médio regular</option>
+                            <option value="Ensino médio técnico">Ensino médio técnico/técnico profissionalizante</option>
+                            <option value="Ensino superior | Graduação">Ensino superior | Graduação</option>
+                            <option value="Pós-graduação | Especialização / MBA">Pós-graduação | Especialização / MBA</option>
+                            <option value="Pós-graduação | Mestrado e doutorado">Pós-graduação | Mestrado e doutorado</option>
+                            <option value="Outra">Outra</option>
+                            <option value="Prefiro não responder">Prefiro não responder</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="deficiencia" class="form-label fw-semibold small text-white">Deficiência *</label>
+                        <select class="form-select p-2 text-white select-custom-purple" id="deficiencia" name="deficiencia" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Não tenho deficiência">Não tenho deficiência</option>
+                            <option value="Auditiva">Auditiva</option>
+                            <option value="Fala">Fala</option>
+                            <option value="Física">Física</option>
+                            <option value="Intelectual">Intelectual</option>
+                            <option value="Múltipla">Múltipla</option>
+                            <option value="Psicossocial">Psicossocial</option>
+                            <option value="Visual">Visual</option>
+                            <option value="Outras">Outras</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="orientacao" class="form-label fw-semibold small text-white">Orientação sexual *</label>
+                        <select class="form-select p-2 text-white select-custom-purple" id="orientacao" name="orientacao" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Heterossexual">Heterossexual</option>
+                            <option value="LGBTQIA+">LGBTQIA+</option>
+                            <option value="Prefiro não informar">Prefiro não informar</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="curriculo" class="form-label fw-semibold small text-white">Anexar currículo (PDF/DOC) *</label>
+                <input type="file" class="form-control rounded-3 p-2 text-white input-custom-purple" id="curriculo" name="curriculo" accept=".pdf,.doc,.docx" required />
+            </div>
+            <div class="mb-2 form-check">
+                <input type="checkbox" class="form-check-input" id="checkNovidades" name="checkNovidades" />
+                <label class="form-check-label small text-light opacity-75" for="checkNovidades">
+                    Aceito receber emails com novidades e dicas do <strong>EMPREGA</strong><a href="#" class="text-decoration-none text-pink">Elas</a>
+                </label>
+            </div>
+            <div class="mb-2 form-check">
+                <input type="checkbox" class="form-check-input" id="checkVagas" name="checkVagas" />
+                <label class="form-check-label small text-light opacity-75" for="checkVagas">Aceito receber alerta de vagas.</label>
+            </div>
+            <div class="mb-2 form-check">
+                <input type="checkbox" class="form-check-input" id="checkProcessos" name="checkProcessos" />
+                <label class="form-check-label small text-light opacity-75" for="checkProcessos">Aceito receber comunicações sobre o andamento de processos seletivos.</label>
+            </div>
+            <div class="mb-4 form-check">
+                <input type="checkbox" class="form-check-input" id="checkTermos" name="checkTermos" required />
+                <label class="form-check-label small text-light opacity-75" for="checkTermos">
+                    Eu concordo com os <a href="#" class="text-decoration-none text-pink">Termos de Uso</a>, <a href="#" class="text-decoration-none text-pink">Política de Privacidade</a> e <a href="#" class="text-decoration-none text-pink">Cookies</a>.
+                </label>
+            </div>
+            <p class="small text-light opacity-100 mb-4">
+                Ao continuar, autorizo o compartilhamento temporário das minhas informações de contato com o
+                <strong>EMPREGA</strong><a href="#" class="text-decoration-none text-pink">Elas</a>.
+            </p>
+            <button type="submit" class="btn btn-pink fw-bold text-uppercase rounded-3 d-block mx-auto btn-submit-advance">
+                Avançar
+            </button>
+        </form>
+    </div>
+    <!-- Modal de Caixa de Diálogo Customizada -->
+<div class="modal fade" id="modalDialogoCadastro" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content modal-dialog-emprega">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold d-flex align-items-center gap-2" id="modalDialogoTitulo">
+                    <i class="bi bi-check-circle-fill text-pink"></i>
+                    <span>Cadastro Realizado!</span>
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body p-4" id="modalDialogoCorpo">
+                <!-- O conteúdo será preenchido dinamicamente pelo JavaScript -->
+            </div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn btn-pink px-4 fw-bold" id="modalDialogoBtnOk" data-bs-dismiss="modal">
+                    Entendi
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+<script
+        src="js/bootstrap.bundle.min.js"
+        class="astro-vvvwv3sm"
+></script>
+<div class="b-example-divider"></div>
+<div class="container">
+    <footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+        <div class="me-auto footer-brand-container">
+            <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+                <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+            </a>
+            <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+            <div class="d-flex gap-3 fs-5">
+                <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+            </div>
+        </div>
+        <div class="col-auto">
+            <h6 class="fw-bold text-pink">Para candidatos</h6>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+                <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+                <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+                <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+            </ul>
+        </div>
+        <div class="col-auto">
+            <h6 class="fw-bold text-pink">Para empresas</h6>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+                <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+            </ul>
+        </div>
+        <div class="col-auto">
+            <h6 class="fw-bold text-pink">Institucional</h6>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+                <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+                <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+            </ul>
+        </div>
+        <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+            <div class="text-white-50 small">
+                <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+            </div>
+            <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+                <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+                <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+                <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+            </ul>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

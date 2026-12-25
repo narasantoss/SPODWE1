@@ -1,0 +1,70 @@
+{
+  "post1": [
+    {
+      "col1": "Nível de ocupação no mercado",
+      "col2": "49,1%",
+      "col3": "68,8%"
+    },
+    {
+      "col1": "Taxa de desocupação (desemprego geral)",
+      "col2": "~10,1% (mulheres Negras)",
+      "col3": "~4,6% (homens não negros)"
+    },
+    {
+      "col1": "Rendimento médio relativo",
+      "col2": "78,6% do salário masculino",
+      "col3": "100% (base de comparação)"
+    }
+  ],
+  "post2": [
+    {
+      "col1": "Indústria geral",
+      "col2": "79,2%",
+      "col3": "38,5%"
+    },
+    {
+      "col1": "Comércio e reparação",
+      "col2": "63,8%",
+      "col3": "24,0%"
+    },
+    {
+      "col1": "Serviços",
+      "col2": "68,5%",
+      "col3": "53,2%"
+    }
+  ],
+  "post3": [
+    {
+      "col1": "Microempreendedoras individuais (MEI)",
+      "col2": "46,2%",
+      "col3": "Autonomia e flexibilidade de horários"
+    },
+    {
+      "col1": "Microempresas (ME) e EPP",
+      "col2": "33,5%",
+      "col3": "Identificação de oportunidade de mercado"
+    },
+    {
+      "col1": "Negócios informais/sem CNPJ",
+      "col2": "20,3%",
+      "col3": "Necessidade imediata de geração de renda"
+    }
+  ],
+  "post4": [
+    {
+      "col1": "Nível operacional/auxiliar",
+      "col2": "52,1%",
+      "col3": "47,9%"
+    },
+    {
+      "col1": "Gerência intermediária e coordenação",
+      "col2": "38,4%",
+      "col3": "61,6%"
+    },
+    {
+      "col1": "Diretoria executiva e conselhos",
+      "col2": "17,2%",
+      "col3": "82,8%"
+    }
+  ]
+}

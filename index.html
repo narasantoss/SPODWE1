@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>Início</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body class="f">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="index.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav d-flex align-items-center ms-md-3">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vagas.html">Vagas de emprego</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html">Para empresas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quem.html">Quem somos</a></li></ul>
+                <div class="d-flex gap-2 ms-auto">
+                    <a href="entrar.html" class="btn btn-pink">Entrar</a>
+                    <a href="cadastro.html" class="btn btn-outline-custom">Cadastrar-se</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <div id="myCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"
+            ></button>
+            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"
+            ></button>
+            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3"
+            ></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imgs/13.png"
+                     class="d-block w-100 h-100 object-fit-cover" alt="Mulher profissional atuando em laboratório de pesquisa e tecnologia">
+                <div class="container">
+                    <div class="carousel-caption text-start text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-5">Mulheres na STEM</h1>
+                        <p class="lead opacity-90 mb-2 text-white fw-bold text-shadow-strong">
+                            Encontre oportunidades em inovação, pesquisa e <br>exatas com contratação inclusiva.</p>
+                        <a href="vagas.html" class="btn btn-purple px-4 py-2 fw-bold">Explorar vagas na STEM</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/31.jpg"
+                     class="d-block w-100 h-100 object-fit-cover object-fit-top"
+                     alt="Equipe de mulheres garçonetes trabalhando no atendimento ao público">
+                <div class="container">
+                    <div class="carousel-caption text-start text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-5 text-shadow-strong">Serviços e operacional</h1>
+                        <p class="lead mb-2 text-white fw-bold text-shadow-strong">Vagas no comércio, gastronomia e mais <br>com horários flexíveis perto de você.</p>
+                        <a href="vagas.html" class="btn btn-purple px-4 py-2 fw-bold">Ver vagas operacionais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/11.jpg"
+                     class="d-block w-100 h-100 object-fit-cover" alt="Mulheres em reunião em ambiente corporativo moderno">
+                <div class="container">
+                    <div class="carousel-caption text-start text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-4">Gestão e mercado</h1>
+                        <p class="lead mb-2 text-white fw-bold text-shadow-strong">Impulsione sua carreira em posições de gestão, <br>administração e novos projetos.</p>
+                        <a href="vagas.html" class="btn btn-purple px-4 py-2 fw-bold">Buscar cargos executivos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button
+                class="carousel-control-prev cube-arrow carousel-arrow-custom carousel-arrow-prev"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="prev">&#10094;
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+                class="carousel-control-next cube-arrow carousel-arrow-custom carousel-arrow-next"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="next">&#10095;
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+    <div class="container">
+        <div class="album py-0 bg-purple-dark">
+            <div class="container">
+                <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-2 pb-1 my-3 border-bottom border-secondary">
+                    <h5 class="fw-bold m-0 text-white">
+                        <span id="contadorVagas" class="text-pink fs-contador">0</span> vagas para você
+                    </h5>
+                </div>
+                <div class="album py-4 mb-6 bg-purple-very-dark scrollable-vagas">
+                    <div class="container">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3" id="gridVagas">
+                            <div class="col">
+                                <div class="card card-vaga shadow-sm h-100">
+                                    <img src="imgs/10.jpg" class="img-vaga w-100 object-fit-cover object-fit-top" alt="Monitora de teleatendimento">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="fw-bold text-white mb-1">Monitora de teleatendimento</h5>
+                                        <p class="small text-pink opacity-75 mb-2"><strong>Socorro e Logística Urbana Ltda</strong></p>
+                                        <p class="card-text text-light opacity-90 small mb-3">
+                                            Acolha chamados de emergência e coordene o acionamento de veículos de apoio na zona sul de São Paulo.
+                                        </p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+                                            <div class="btn-group gap-2">
+                                                <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalVaga1">
+                                                    Saber mais
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-custom" onclick="alternarSalvar(this)">
+                                                    <i class="bi bi-bookmark"></i> Salvar
+                                                </button>
+                                            </div>
+                                            <small class="text-light opacity-50">19/10/2026</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card card-vaga shadow-sm h-100">
+                                    <img src="imgs/23.jpg" class="img-vaga w-100 object-fit-cover object-fit-center" alt="Auxiliar administrativa">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="fw-bold text-white mb-1">Auxiliar administrativa</h5>
+                                        <p class="small text-pink opacity-75 mb-2"><strong>Soluções Corporativas Elas</strong></p>
+                                        <p class="card-text text-light opacity-90 small mb-3">
+                                            Apoie na organização de documentos, planilhas financeiras e rotinas operacionais no centro comercial.
+                                        </p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+                                            <div class="btn-group gap-2">
+                                                <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalVaga2">
+                                                    Saber mais
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-custom" onclick="alternarSalvar(this)">
+                                                    <i class="bi bi-bookmark"></i> Salvar
+                                                </button>
+                                            </div>
+                                            <small class="text-light opacity-50">18/10/2026</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card card-vaga shadow-sm h-100">
+                                    <img src="imgs/3.jpg" class="img-vaga w-100 object-fit-cover object-fit-center" alt="Desenvolvedora Frontend Jr.">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="fw-bold text-white mb-1">Desenvolvedora Frontend Jr.</h5>
+                                        <p class="small text-pink opacity-75 mb-2"><strong>TechInovação & Diversidade</strong></p>
+                                        <p class="card-text text-light opacity-90 small mb-3">
+                                            Crie interfaces web responsivas e acessíveis utilizando HTML, CSS e JavaScript em ambiente inovador.
+                                        </p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+                                            <div class="btn-group gap-2">
+                                                <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalVaga3">
+                                                    Saber mais
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-custom" onclick="alternarSalvar(this)">
+                                                    <i class="bi bi-bookmark"></i> Salvar
+                                                </button>
+                                            </div>
+                                            <small class="text-light opacity-50">17/10/2026</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card card-vaga shadow-sm h-100">
+                                    <img src="imgs/5.png" class="img-vaga w-100 object-fit-cover object-fit-top" alt="Atendente de loja">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="fw-bold text-white mb-1">Atendente de loja</h5>
+                                        <p class="small text-pink opacity-75 mb-2"><strong>Rede de Varejo Feminino</strong></p>
+                                        <p class="card-text text-light opacity-90 small mb-3">
+                                            Proporcione um atendimento acolhedor aos clientes, auxiliando no caixa e na organização de produtos.
+                                        </p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+                                            <div class="btn-group gap-2">
+                                                <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalVaga4">
+                                                    Saber mais
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-custom" onclick="alternarSalvar(this)">
+                                                    <i class="bi bi-bookmark"></i> Salvar
+                                                </button>
+                                            </div>
+                                            <small class="text-light opacity-50">15/10/2026</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card card-vaga shadow-sm h-100">
+                                    <img src="imgs/20.jpg" class="img-vaga" alt="Analista de marketing digital">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="fw-bold text-white mb-1">Analista de marketing digital</h5>
+                                        <p class="small text-pink opacity-75 mb-2"><strong>Agência Conectadas BR</strong></p>
+                                        <p class="card-text text-light opacity-90 small mb-3">
+                                            Gerencie redes sociais, elabore campanhas de engajamento e monitore métricas de desempenho.
+                                        </p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+                                            <div class="btn-group gap-2">
+                                                <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalVaga5">
+                                                    Saber mais
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-custom" onclick="alternarSalvar(this)">
+                                                    <i class="bi bi-bookmark"></i> Salvar
+                                                </button>
+                                            </div>
+                                            <small class="text-light opacity-50">12/10/2026</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalVaga1" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content modal-custom rounded-4 shadow">
+                            <div class="modal-header border-bottom border-secondary position-relative justify-content-center">
+                                <div class="text-center w-100">
+                                    <h4 class="modal-title fw-bold text-white text-center">Monitora de teleatendimento</h4>
+                                </div>
+                                <button type="button" class="btn-close btn-close-white position-absolute end-0 me-3" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                            </div>
+                            <div class="modal-body p-4">
+                                <div class="row g-3 mb-4 text-center">
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Salário</small>
+                                            <strong class="text-pink">R$ 2.086,78/mês</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Modalidade</small>
+                                            <strong class="text-white">Presencial</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Publicada em</small>
+                                            <strong class="text-white">19/10/2026</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Experiência</small>
+                                            <strong class="text-white">Até 6 meses</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="small text-light opacity-75 mb-3">📍 Rua Yoshio Takata, Vila Água Funda - São Paulo, SP (Região Sul - Sacomã/Zoológico)</p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a empresa</h5>
+                                <p class="small text-light opacity-90 mb-4">
+                                    A <strong class="text-pink-light">Socorro e Logística Urbana Ltda</strong> é referência em assistência emergencial 24h na grande São Paulo. Nosso ambiente de trabalho prioriza a colaboração, o respeito à diversidade e o acolhimento, oferecendo plano de desenvolvimento contínuo para mulheres na área operacional.
+                                </p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a vaga</h5>
+                                <p class="small text-light opacity-90 mb-4">
+                                    Responsável pelo atendimento telefônico e via sistema para registro de solicitações de socorro e remoção de veículos, acionamento de motoristas e prestadores de serviço, validação de dados e coberturas, suporte operacional à equipe e comunicação com seguradoras.
+                                </p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">O que a empresa pede</h5>
+                                <ul class="small text-light opacity-90 mb-4 ps-3">
+                                    <li>Ensino médio completo</li>
+                                    <li>Experiência prévia de até 6 meses em atendimento ao cliente</li>
+                                    <li>Facilidade com sistemas de computador e boa comunicação</li>
+                                </ul>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Benefícios</h5>
+                                <div class="d-flex flex-wrap gap-2 mb-4">
+                                    <span class="badge bg-secondary px-3 py-2">Vale-alimentação</span>
+                                    <span class="badge bg-secondary px-3 py-2">Convênio médico</span>
+                                    <span class="badge bg-secondary px-3 py-2">Seguro de vida</span>
+                                    <span class="badge bg-secondary px-3 py-2">Vale-transporte</span>
+                                </div>
+                                <div class="p-3 rounded border text-center box-cv-upload">
+                                    <label for="cvInput1" class="form-label text-white fw-bold mb-2 small d-block">
+                                        <i class="bi bi-file-earmark-arrow-up text-pink"></i> Anexe seu currículo (PDF ou Word):
+                                    </label>
+                                    <input type="file" class="form-control form-control-sm mx-auto mb-3 input-cv-file" id="cvInput1" accept=".pdf,.doc,.docx">
+                                    <button type="button" class="btn btn-pink px-4 py-2 fw-bold" onclick="enviarCandidatura(1)">
+                                        Candidate-se
+                                    </button>
+                                    <div id="msgSucesso1" class="small mt-2 fw-bold text-success-custom d-none">
+                                        ✓ Currículo associado e candidatura enviada com sucesso!
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalVaga2" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content modal-custom rounded-4 shadow">
+                            <div class="modal-header border-bottom border-secondary position-relative justify-content-center">
+                                <div class="text-center w-100">
+                                    <h4 class="modal-title fw-bold text-white text-center">Auxiliar administrativa</h4>
+                                </div>
+                                <button type="button" class="btn-close btn-close-white position-absolute end-0 me-3" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                            </div>
+                            <div class="modal-body p-4">
+                                <div class="row g-3 mb-4 text-center">
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Salário</small>
+                                            <strong class="text-pink">R$ 2.300,00/mês</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Modalidade</small>
+                                            <strong class="text-white">Híbrido</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Publicada em</small>
+                                            <strong class="text-white">18/10/2026</strong>
+                                        </div>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <div class="box-info-purple">
+                                            <small class="text-light opacity-75 d-block">Experiência</small>
+                                            <strong class="text-white">Sem experiência</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="small text-light opacity-75 mb-3">📍 Avenida Paulista, Bela Vista - São Paulo, SP</p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a empresa</h5>
+                                <p class="small text-light opacity-90 mb-4">
+                                    A <strong class="text-pink-light">Soluções Corporativas Elas</strong> é uma consultoria voltada para a gestão inclusiva e atração de talentos diversos. Oferecemos um ambiente acolhedor com horários flexíveis e mentoria para jovens profissionais em início de carreira.
+                                </p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a vaga</h5>
+                                <p class="small text-light opacity-90 mb-4">
+                                    Apoio na organização de documentos corporativos, atendimento por e-mail, atualização de planilhas financeiras básicas e suporte logístico em eventos internos da empresa.
+                                </p>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">O que a empresa pede</h5>
+                                <ul class="small text-light opacity-90 mb-4 ps-3">
+                                    <li>Ensino médio completo</li>
+                                    <li>Conhecimentos básicos do Pacote Office (Excel e Word)</li>
+                                    <li>Proatividade e vontade de aprender</li>
+                                </ul>
+                                <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Benefícios</h5>
+                                <div class="d-flex flex-wrap gap-2 mb-4">
+                                    <span class="badge bg-secondary px-3 py-2">Vale-refeição</span>
+                                    <span class="badge bg-secondary px-3 py-2">Auxílio creche</span>
+                                    <span class="badge bg-secondary px-3 py-2">Plano de saúde</span>
+                                    <span class="badge bg-secondary px-3 py-2">Vale-transporte</span>
+                                </div>
+                                <div class="p-3 rounded border text-center box-cv-upload">
+                                    <label for="cvInput2" class="form-label text-white fw-bold mb-2 small d-block">
+                                        <i class="bi bi-file-earmark-arrow-up text-pink"></i> Anexe seu currículo (PDF ou Word):
+                                    </label>
+                                    <input type="file" class="form-control form-control-sm mx-auto mb-3 input-cv-file" id="cvInput2" accept=".pdf,.doc,.docx">
+                                    <button type="button" class="btn btn-pink px-4 py-2 fw-bold" onclick="enviarCandidatura(2)">
+                                        Candidate-se
+                                    </button>
+                                    <div id="msgSucesso2" class="small mt-2 fw-bold text-success-custom d-none">
+                                        ✓ Currículo associado e candidatura enviada com sucesso!
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalVaga3" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content modal-custom rounded-4 shadow">
+                            <h4 class="modal-title fw-bold text-white text-center">Analista de marketing digital</h4>
+                        </div>
+                        <button type="button" class="btn-close btn-close-white position-absolute end-0 me-3" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="row g-3 mb-4 text-center">
+                            <div class="col-6 col-md-3">
+                                <div class="box-info-purple">
+                                    <small class="text-light opacity-75 d-block">Salário</small>
+                                    <strong class="text-pink">R$ 3.800,00/mês</strong>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="box-info-purple">
+                                    <small class="text-light opacity-75 d-block">Modalidade</small>
+                                    <strong class="text-white">Híbrido</strong>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="box-info-purple">
+                                    <small class="text-light opacity-75 d-block">Publicada em</small>
+                                    <strong class="text-white">12/10/2026</strong>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="box-info-purple">
+                                    <small class="text-light opacity-75 d-block">Experiência</small>
+                                    <strong class="text-white">Acima de 2 anos</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="small text-light opacity-75 mb-3">📍 Pinheiros - São Paulo, SP (2 dias presenciais / 3 dias home-office)</p>
+                        <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a empresa</h5>
+                        <p class="small text-light opacity-90 mb-4">
+                            A <strong class="text-pink-light">Agência Conectadas BR</strong> é focada no fortalecimento do posicionamento digital de marcas lideradas por mulheres. Nosso ambiente é dinâmico, criativo e focado no crescimento em equipe.
+                        </p>
+                        <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Sobre a vaga</h5>
+                        <p class="small text-light opacity-90 mb-4">
+                            Planejamento de campanhas para redes sociais, produção de conteúdo estratégico, gestão de mídias pagas (Meta Ads) e criação de relatórios de desempenho e alcance.
+                        </p>
+                        <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">O que a empresa pede</h5>
+                        <ul class="small text-light opacity-90 mb-4 ps-3">
+                            <li>Ensino superior completo ou cursando em Marketing ou Comunicação</li>
+                            <li>Experiência com gestão de mídias e produção de artes básicas no Canva/Photoshop</li>
+                            <li>Domínio de ferramentas de métricas digitais</li>
+                        </ul>
+                        <h5 class="fw-bold text-pink border-bottom border-secondary pb-2 mb-2">Benefícios</h5>
+                        <div class="d-flex flex-wrap gap-2 mb-4">
+                            <span class="badge bg-secondary px-3 py-2">Vale-alimentação</span>
+                            <span class="badge bg-secondary px-3 py-2">Plano de saúde</span>
+                            <span class="badge bg-secondary px-3 py-2">Day-off no aniversário</span>
+                            <span class="badge bg-secondary px-3 py-2">Vale-transporte</span>
+                        </div>
+                        <div class="p-3 rounded border text-center box-cv-upload">
+                            <label for="cvInput5" class="form-label text-white fw-bold mb-2 small d-block">
+                                <i class="bi bi-file-earmark-arrow-up text-pink"></i> Anexe seu currículo (PDF ou Word):
+                            </label>
+                            <input type="file" class="form-control form-control-sm mx-auto mb-3 input-cv-file" id="cvInput5" accept=".pdf,.doc,.docx">
+                            <button type="button" class="btn btn-pink px-4 py-2 fw-bold" onclick="enviarCandidatura(5)">
+                                Candidate-se
+                            </button>
+                            <div id="msgSucesso5" class="small mt-2 fw-bold text-success-custom d-none">
+                                ✓ Currículo associado e candidatura enviada com sucesso!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    <section class="container py-2 mb-2 bg-purple-medium">
+        <div class="container">
+            <h4 class="text-center fw-bold text-white mb-3"><span class="text-pink fw-bold">&rsaquo;</span> Parceiros que transformam oportunidades em realidade</h4>
+            <div class="d-flex flex-wrap align-items-center justify-content-center gap-5 gap-md-8 opacity-75">
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-buildings fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">INDUSTRY<br><small class="fw-normal text-white-50">Avante</small></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-hospital fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">housy<br><small class="fw-normal text-white-50">Educação e Vida</small></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-briefcase fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">Succession<br><small class="fw-normal text-white-50">Estágio e Carreira</small></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-cpu fs-5 text-pink"></i>
+                    <span class="fw-bold fs-5 text-white">bladERun<span class="text-pink">.ai</span></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-people fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">Trainspotting<br><small class="fw-normal text-white-50">Empreendedora</small></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-flower2 fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">Lilico<br><small class="fw-normal text-white-50">Desenvolvimento</small></span>
+                </div>
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="bi bi-award fs-5 text-pink"></i>
+                    <span class="fw-bold lh-1 small">Shape of Water<br><small class="fw-normal text-white-50">Instituto</small></span>
+                </div>
+            </div>
+    </section>
+    <section class="container mb-0">
+        <h2 class="text-white fw-bold mb-0 text-center mt-5 pb-2 border-bottom">Trilhas de aprendizagem em destaque</h2>
+        <div class="cube-slider-wrapper">
+            <button class="cube-arrow" onclick="moveSlider(-310)">&#10094;</button>
+            <div class="cube-slider-track" id="cubeSliderTrack">
+                <div class="cube-card" data-category="Gestão e Negócios">
+                    <span class="cube-card-badge">Gestão e Negócios</span>
+                    <h3 class="cube-card-title">Trilha: Empreendedorismo e gestão financeira</h3>
+                    <p class="cube-card-text">Planejamento estratégico, precificação, controle de caixa e formalização de novos negócios.</p>
+                    <a href="https://sebrae.com.br/sites/PortalSebrae/cursosonline" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Vendas e Atendimento">
+                    <span class="cube-card-badge">Vendas e Atendimento</span>
+                    <h3 class="cube-card-title">Trilha: Excelência em vendas e atendimento</h3>
+                    <p class="cube-card-text">Técnicas de comunicação assertiva, negociação, fidelização e pós-venda humanizado.</p>
+                    <a href="https://www.ev.org.br/cursos/atendimento-ao-publico" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Carreira">
+                    <span class="cube-card-badge">Carreira</span>
+                    <h3 class="cube-card-title">Trilha: Liderança feminina e comunicação</h3>
+                    <p class="cube-card-text">Desenvolvimento de postura executiva, inteligência emocional e liderança de equipes.</p>
+                    <a href="https://www.coursera.org/courses?query=lideran%C3%A7a" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Saúde e Bem-estar">
+                    <span class="cube-card-badge">Saúde e Bem-estar</span>
+                    <h3 class="cube-card-title">Trilha: Auxiliar de cuidados e acolhimento</h3>
+                    <p class="cube-card-text">Capacitação em rotinas de cuidados da saúde preventiva, idosos e assistência comunitária.</p>
+                    <a href="https://www.ev.org.br/" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Marketing">
+                    <span class="cube-card-badge">Marketing</span>
+                    <h3 class="cube-card-title">Trilha: Marketing digital e redes sociais</h3>
+                    <p class="cube-card-text">Produção de conteúdo, branding, criação de anúncios e estratégias de engajamento online.</p>
+                    <a href="https://skillshop.exceedlms.com/student/catalog/browse" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+            </div>
+            <button class="cube-arrow" onclick="moveSlider(310)">&#10095;</button>
+        </div>
+    </section>
+
+    <div class="container my-4 box-cards-container">
+        <div class="row g-0 rounded-4 overflow-hidden border border-secondary shadow-lg">
+            <div class="col-md-6 p-4 bg-purple-card-left">
+                <h4 class="fw-bold mb-3 ps-2 border-start border-4 border-pink text-pink">
+                    Para candidatas
+                </h4>
+                <div class="d-flex flex-column gap-3 mb-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white flex-shrink-0 icon-box-pink">
+                            <i class="bi bi-briefcase icon-size-18"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Vagas de estágio e trainee</h6>
+                            <p class="text-light opacity-75 small mb-0">Acesse oportunidades filtradas por área e localidade.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white flex-shrink-0 icon-box-pink">
+                            <i class="bi bi-graph-up-arrow icon-size-19"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Desenvolvimento de carreira</h6>
+                            <p class="text-light opacity-75 small mb-0">Trilhas de aprendizado para evoluir seu perfil.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center text-white flex-shrink-0 icon-box-pink">
+                            <i class="bi bi-search icon-size-20"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Matching inteligente</h6>
+                            <p class="text-light opacity-75 small mb-0">Conectamos seu perfil às vagas certas automaticamente.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center">
+                    <a href="cadastro.html" class="btn btn-pink rounded-3 px-3 py-2 fw-bold text-white">
+                        Quero me candidatar
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6 p-4 bg-purple-card-right">
+                <h4 class="fw-bold mb-3 ps-2 border-start border-4 border-white text-white">
+                    Para empresas
+                </h4>
+                <div class="d-flex flex-column gap-3 mb-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 icon-box-white">
+                            <i class="bi bi-people text-pink icon-size-19"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Dashboard de candidatas</h6>
+                            <p class="text-light opacity-75 small mb-0">Veja quem demonstrou interesse nas suas vagas.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 icon-box-white">
+                            <i class="bi bi-check-square text-pink icon-size-18"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Publicação de vagas fácil</h6>
+                            <p class="text-light opacity-75 small mb-0">Cadastre suas vagas em poucos cliques.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 icon-box-white">
+                            <i class="bi bi-shield-check text-pink icon-size-21"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0 text-white">Acesso direto aos currículos</h6>
+                            <p class="text-light opacity-75 small mb-0">Avalie e baixe os currículos das candidatas interessadas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center">
+                    <a href="empresas.html" class="btn border border-white rounded-3 px-4 py-1 fw-bold text-pink bg-purple-dark">
+                        Contratar talentos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="p-5 text-center rounded-4 shadow-sm border border-secondary bg-purple-very-dark">
+            <h1 class="fw-bold text-white mb-2 fs-title-banner">
+                Crie seu perfil <span class="text-pink">gratuito</span>
+            </h1>
+            <p class="col-lg-8 mx-auto text-light opacity-75 mb-4 fs-subtitle-banner">
+                Com cadastro você aplica para vagas, acessa programas e salva o que te interessa.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-3">
+                <a href="cadastro.html" class="btn btn-pink btn-lg px-4 rounded-pill fw-bold fs-17">
+                    Sou candidata
+                </a><p class="text-light opacity-100 mb-0 fs-16">ou</p>
+                <a href="empresas.html" class="btn btn-outline-custom btn-lg px-4 rounded-pill fw-bold fs-17">
+                    Sou empresa
+                </a>
+            </div>
+            <div>
+                <a href="entrar.html" class="text-decoration-underline fw-semibold small text-pink">
+                    Já tem cadastro? Entrar <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+<script
+        src="js/bootstrap.bundle.min.js"
+        class="astro-vvvwv3sm"
+></script>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+    <div class="me-auto footer-brand-container">
+        <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+            <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+        </a>
+        <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+        <div class="d-flex gap-3 fs-5">
+            <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+        </div>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para candidatos</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+            <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para empresas</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Institucional</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+            <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+            <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+        </ul>
+    </div>
+    <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+        <div class="text-white-50 small">
+            <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+        </div>
+        <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>

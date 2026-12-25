@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>Configurações - Empresa</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/sign-in/"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body class="l">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="areaemp.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="d-flex gap-2 ms-auto">
+                    <a href="areaemp.html" class="btn btn-outline-custom">Voltar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container pt-1 pb-4 my-3 d-flex justify-content-center">
+    <div class="modal-dialog w-100 max-w-800">
+        <div class="modal-content rounded-4 shadow p-4 modal-config-box">
+            <div class="d-flex justify-content-between align-items-center mb-0">
+                <button type="button" class="btn btn-sm btn-outline-danger rounded-3 fw-semibold d-inline-flex align-items-center btn-delete-account"
+                        data-bs-toggle="modal" data-bs-target="#modalExcluirConta">
+                    <i class="bi bi-trash3-fill me-1 icon-trash-align"></i>Excluir conta
+                </button>
+            </div>
+            <div class="text-center mb-2">
+                <h1 class="fw-bold fs-3 text-white">Configurações da conta</h1>
+            </div>
+            <ul class="nav nav-tabs border-bottom-0 justify-content-center gap-2 mb-4" id="settingsTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-bold text-white" id="dados-tab" data-bs-toggle="tab" data-bs-target="#dados-pane" type="button" role="tab">
+                        Dados corporativos & endereço
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-white" id="diversidade-tab" data-bs-toggle="tab" data-bs-target="#diversidade-pane" type="button" role="tab">
+                        Porte & cultura inclusiva
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-white" id="curriculo-tab" data-bs-toggle="tab" data-bs-target="#curriculo-pane" type="button" role="tab">
+                        Apresentação & branding
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content" id="settingsTabsContent">
+                <div class="tab-pane fade show active" id="dados-pane" role="tabpanel">
+                    <form action="#" method="POST">
+                        <div class="text-center mb-4">
+                            <div class="position-relative d-inline-block">
+                                <img src="imgs/logo.png" alt="Logotipo da empresa" class="rounded-circle border border-2 border-pink logo-avatar">
+                                <label for="uploadFoto" class="btn btn-pink btn-sm rounded-circle position-absolute bottom-0 end-0 p-1" title="Alterar logo">
+                                    <i class="bi bi-camera-fill px-0"></i>
+                                </label>
+                                <input type="file" id="uploadFoto" class="d-none" accept="image/*">
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Nome fantasia *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="TechInovação & Diversidade" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Razão social *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="TechInovação Soluções Tecnológicas Ltda" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-white">CNPJ *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="12.345.678/0001-90" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-white">E-mail corporativo *</label>
+                                <input type="email" class="form-control p-2 text-white input-custom-purple" value="contato@techinovacao.com.br" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-white">Telefone/WhatsApp *</label>
+                                <input type="tel" class="form-control p-2 text-white input-custom-purple" value="(11) 3100-2020" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">CEP *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="01310-100" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-white">Endereço da sede *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Avenida Paulista" required />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">Número *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="1000" required />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-white">Complemento</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="Conjunto 1201" />
+                            </div>
+                            <div class="col-md-5">
+                                <label class="form-label fw-semibold small text-white">Cidade *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="São Paulo" required />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label fw-semibold small text-white">Estado *</label>
+                                <input type="text" class="form-control p-2 text-white input-custom-purple" value="SP" maxlength="2" required />
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Salvar dados corporativos
+                        </button>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="diversidade-pane" role="tabpanel">
+                    <form action="#" method="POST">
+                        <div class="p-3 rounded-3 mb-4 box-culture-info">
+                            <p class="text-light opacity-75 small mb-3">
+                                Informe os compromissos de diversidade e estrutura da sua empresa para assim serem repassados às candidatas os valores da organização.
+                            </p>
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-4">
+                                    <label for="ident" class="form-label fw-semibold small text-white">Porte da empresa *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="ident">
+                                        <option>Startup (até 19 funcionários)</option>
+                                        <option selected>Pequeno porte (20 a 99)</option>
+                                        <option>Médio porte (100 a 499)</option>
+                                        <option>Grande porte (500+)</option>
+                                        <option>Multinacional</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="raca" class="form-label fw-semibold small text-white">Setor de atuação *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="raca">
+                                        <option selected>Tecnologia e Software</option>
+                                        <option>Administração e Gestão</option>
+                                        <option>Atendimento e Call Center</option>
+                                        <option>Vendas e Comércio</option>
+                                        <option>Saúde e Serviços</option>
+                                        <option>Outros</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="nivel" class="form-label fw-semibold small text-white">Liderança feminina (%) *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="nivel">
+                                        <option>Abaixo de 20%</option>
+                                        <option>De 20% a 40%</option>
+                                        <option selected>De 40% a 60%</option>
+                                        <option>Acima de 60%</option>
+                                        <option>Empresa 100% liderada por mulheres</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="deficiencia" class="form-label fw-semibold small text-white">Vagas para PcD *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="deficiencia">
+                                        <option selected>Acessibilidade total e vagas PcD ativas</option>
+                                        <option>Acessibilidade física na sede</option>
+                                        <option>Acessibilidade em processo de adaptação</option>
+                                        <option>Vagas prioritariamente remotas</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="orientacao" class="form-label fw-semibold small text-white">Programa de mentoria/acolhimento *</label>
+                                    <select class="form-select p-2 text-white select-custom-purple" id="orientacao">
+                                        <option selected>Possui mentoria interna para mulheres</option>
+                                        <option>Oferece auxílio creche e horários flexíveis</option>
+                                        <option>Possui comitê de diversidade atrito</option>
+                                        <option>Em fase de implementação</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Salvar cultura corporativa
+                        </button>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="curriculo-pane" role="tabpanel">
+                    <form action="#" method="POST" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-white">Site institucional ou canal oficial *</label>
+                            <input type="text" class="form-control rounded-3 p-2 text-white input-custom-purple" value="https://www.techinovacao.com.br" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-white">Apresentação da empresa (pitch institucional) *</label>
+                            <div class="d-flex align-items-center justify-content-between p-2 mb-3 rounded-3 box-file-preview">
+                                <div class="d-flex align-items-center gap-2 text-white small">
+                                    <i class="bi bi-file-earmark-pdf-fill text-pink fs-5 icon-pdf-align"></i>
+                                    <span>apresentacao_institucional_techinovacao.pdf</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <a href="https://eppg.fgv.br/sites/default/files/teste.pdf" target="_blank" class="btn btn-sm btn-outline-light py-0 px-2" title="Visualizar arquivo">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <label class="form-label fw-semibold small text-light opacity-75 mt-1">Deseja substituir o arquivo de apresentação?</label>
+                            <input type="file" class="form-control rounded-3 p-2 text-white input-custom-purple" accept=".pdf,.doc,.docx" />
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold small text-white">Sobre a empresa e ambiente de trabalho</label>
+                            <textarea class="form-control rounded-3 p-2 text-white input-custom-purple" rows="4">A TechInovação desenvolve produtos digitais focados em equidade de gênero na tecnologia. Oferecemos verba para desenvolvimento profissional, horários flexíveis e mentoria individualizada com lideranças femininas.</textarea>
+                        </div>
+                        <button type="submit" class="w-100 btn btn-pink py-2 fw-bold rounded-3 text-uppercase btn-submit-custom">
+                            Atualizar dados do perfil
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalExcluirConta" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 shadow-lg p-3 modal-delete-content">
+                <div class="modal-body text-center pt-2 pb-3">
+                    <div class="mb-3">
+                        <i class="bi bi-exclamation-triangle-fill text-danger icon-alert-lg"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Tem certeza que deseja excluir o cadastro da empresa?</h5>
+                    <p class="small text-light opacity-75 mb-0">
+                        Esta ação apagará permanentemente o perfil corporativo, vagas publicadas e banco de candidatas atreladas a este CNPJ.
+                    </p>
+                </div>
+                <div class="d-flex gap-2 pt-2">
+                    <button type="button" class="btn btn-outline-light w-50 fw-semibold rounded-3" data-bs-dismiss="modal">
+                        Cancelar
+                    </button>
+                    <a href="index.html" class="btn btn-danger w-50 fw-semibold rounded-3 d-flex align-items-center justify-content-center">
+                        Sim, excluir
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<script
+        src="js/bootstrap.bundle.min.js"
+        class="astro-vvvwv3sm"
+></script>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+  <div class="me-auto footer-brand-container">
+    <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+      <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+      <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+    </a>
+    <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+    <div class="d-flex gap-3 fs-5">
+      <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+    </div>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para candidatos</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+      <li class="nav-item mb-1"><a href="perfilemp.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+      <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para empresas</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="empresavaga.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+      <li class="nav-item mb-1"><a href="dashboard.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Institucional</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+      <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+      <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+    </ul>
+  </div>
+  <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+    <div class="text-white-50 small">
+      <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+    </div>
+    <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

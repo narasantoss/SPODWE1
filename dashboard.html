@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Painel da Empresa - EmpregaElas" />
+    <title>Painel da Empresa - EmpregaElas</title>
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="scripts.js" defer></script>
+</head>
+<body class="mad">
+<header class="navbar sticky-top bg-dark flex-md-nowrap p-0 shadow" data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="areaemp.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button class="navbar-toggler d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+</header>
+<div class="container-fluid p-0">
+    <div class="row">
+        <div class="sidebar col-md-3 col-lg-2 p-0 border-end sidebar-roxo-escuro">
+            <div class="offcanvas-md offcanvas-roxo-escuro" tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
+                <div class="offcanvas-header border-bottom border-secondary">
+                    <h5 class="offcanvas-title text-white" id="sidebarMenuLabel">Painel da empresa</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#sidebarMenu" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-md-flex flex-column p-0 pt-lg-3 overflow-y-auto">
+                    <ul class="nav flex-column gap-1 px-2">
+                        <li class="nav-item">
+                            <a class="nav-link d-flex align-items-center gap-2 active fw-bold py-2 rounded nav-link-dashboard-ativo" aria-current="page" href="#">
+                                <i class="bi bi-speedometer2"></i> Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link d-flex align-items-center gap-2 text-white opacity-75 py-2" href="vagascadastradas.html">
+                                <i class="bi bi-briefcase"></i> Minhas vagas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link d-flex align-items-center gap-2 text-white opacity-75 py-2" href="#cand">
+                                <i class="bi bi-people"></i> Candidatas
+                            </a>
+                        </li>
+                    </ul>
+                    <hr class="mt-2 mb-1 opacity-25 hr-rosa" />
+                    <ul class="nav flex-column px-2">
+                        <li class="nav-item">
+                            <a class="nav-link d-flex align-items-center gap-2 text-danger opacity-75 py-1" href="areaemp.html">
+                                <i class="bi bi-box-arrow-right"></i> Sair
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 pt-2 pb-3">
+            <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pb-2 mb-3 border-bottom border-rosa-30">
+                <h1 class="h2 text-white fw-bold m-0">Visão geral</h1>
+                <div class="btn-toolbar mb-2 mb-md-0 gap-2">
+                    <a href="empresavaga.html" class="text-decoration-none"> <button type="button" class="btn btn-pink fw-bold d-flex align-items-center gap-2 btn-publicar-vaga">
+                        <i class="bi bi-plus-lg"></i> Publicar nova vaga
+                    </button></a>
+                </div>
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="p-3 rounded-3 shadow-sm border card-kpi-roxo">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <span class="text-white-50 small fw-bold">Vagas ativas</span>
+                            <i class="bi bi-briefcase fs-4 text-pink"></i>
+                        </div>
+                        <h3 class="text-white fw-bold mb-0">4</h3>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="p-3 rounded-3 shadow-sm border card-kpi-roxo">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <span class="text-white-50 small fw-bold">Candidaturas recebidas</span>
+                            <i class="bi bi-people fs-4 text-pink"></i>
+                        </div>
+                        <h3 class="text-white fw-bold mb-0">128</h3>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="p-3 rounded-3 shadow-sm border card-kpi-roxo">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <span class="text-white-50 small fw-bold">Visualizações das vagas</span>
+                            <i class="bi bi-eye fs-4 text-pink"></i>
+                        </div>
+                        <h3 class="text-white fw-bold mb-0">1.450</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="p-3 rounded-3 mb-4 border card-grafico-roxo">
+                <h5 class="text-white fw-bold mb-3 fs-6">Candidaturas nos últimos 7 dias</h5>
+                <div class="wrapper-grafico-dashboard">
+                    <canvas id="myChart"></canvas>
+                </div>
+            </div>
+            <h4 class="text-white fw-bold mb-3 fs-5" id="cand">Últimas candidaturas recebidas</h4>
+            <div class="table-responsive rounded-3 border border-rosa-30">
+                <table class="table table-striped  mb-0 align-middle custom-purple-table">
+                    <thead>
+                    <tr class="tabela-cabecalho-roxo">
+                        <th scope="col" class="th-dashboard-roxo">Candidata</th>
+                        <th scope="col" class="th-dashboard-roxo">Vaga pretendida</th>
+                        <th scope="col" class="th-dashboard-roxo">Data</th>
+                        <th scope="col" class="th-dashboard-roxo">Status</th>
+                        <th scope="col" class="text-center th-dashboard-roxo">Ação</th>
+                    </tr>
+                    </thead>
+                    <tbody class="text-white">
+                    <tr class="tr-dashboard-roxo">
+                        <td class="fw-bold px-3">Maria Silva</td>
+                        <td>Desenvolvedora Frontend Jr.</td>
+                        <td>Hoje, 14:30</td>
+                        <td><span class="badge bg-warning text-dark">Nova</span></td>
+                        <td class="text-center px-3">
+                            <button class="btn btn-sm btn-outline-light">Ver perfil</button>
+                        </td>
+                    </tr>
+                    <tr class="tr-dashboard-roxo">
+                        <td class="fw-bold px-3">Ana Beatriz Rocha</td>
+                        <td>Analista de marketing digital</td>
+                        <td>Ontem, 18:10</td>
+                        <td><span class="badge bg-info text-dark">Em análise</span></td>
+                        <td class="text-center px-3">
+                            <button class="btn btn-sm btn-outline-light">Ver perfil</button>
+                        </td>
+                    </tr>
+                    <tr class="tr-dashboard-roxo">
+                        <td class="fw-bold px-3">Camila Ferreira</td>
+                        <td>Gerente de projetos</td>
+                        <td>18/10/2026</td>
+                        <td><span class="badge bg-success">Entrevista</span></td>
+                        <td class="text-center px-3">
+                            <button class="btn btn-sm btn-outline-light">Ver perfil</button>
+                        </td>
+                    </tr>
+                    <tr class="tr-dashboard-roxo">
+                        <td class="fw-bold px-3">Juliana Mendes</td>
+                        <td>Desenvolvedora Frontend Jr.</td>
+                        <td>17/10/2026</td>
+                        <td><span class="badge bg-info text-dark">Em análise</span></td>
+                        <td class="text-center px-3">
+                            <button class="btn btn-sm btn-outline-light">Ver perfil</button>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</div>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+  <div class="me-auto footer-brand-container">
+    <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+      <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+      <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+    </a>
+    <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+    <div class="d-flex gap-3 fs-5">
+      <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+    </div>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para candidatos</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+      <li class="nav-item mb-1"><a href="perfilemp.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+      <li class="nav-item mb-1"><a href="vagascadastradas.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+      <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Para empresas</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="empresavaga.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+      <li class="nav-item mb-1"><a href="dashboard.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+    </ul>
+  </div>
+  <div class="col-auto">
+    <h6 class="fw-bold text-pink">Institucional</h6>
+    <ul class="nav flex-column">
+      <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+      <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+      <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+    </ul>
+  </div>
+  <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+    <div class="text-white-50 small">
+      <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+    </div>
+    <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+      <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

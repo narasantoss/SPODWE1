@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sobre o EmpregaElas" />
+    <title>Quem somos - EmpregaElas</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet"/>
+    <script src="scripts.js"></script>
+</head>
+<body class="f">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="index.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav d-flex align-items-center ms-md-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vagas.html">Vagas de emprego</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html">Para empresas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="quem.html">Quem somos</a></li>
+                </ul>
+                <div class="d-flex gap-2 ms-auto">
+                    <a href="entrar.html" class="btn btn-pink">Entrar</a>
+                    <a href="cadastro.html" class="btn btn-outline-custom">Cadastrar-se</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="mt-0 pt-0">
+    <div id="myCarousel" class="carousel slide mb-0" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img id="img-foco" src="imgs/46.jpg"
+                     class="d-block w-100 object-fit-cover carousel-img-custom" alt="Mulher profissional atuando em laboratório de pesquisa e tecnologia">
+                <div class="container">
+                    <div class="carousel-caption top-50 text-end text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-5 text-shadow-custom text-white">Mulheres em f🎯co</h1>
+                        <p class="lead opacity-90 mb-2 text-shadow-custom text-white">
+                            Conheça a plataforma em que mulheres <br>tem transformado com segurança suas carreiras. </p>
+                        <a href="#nubeTabs" class="btn border-white btn-pink px-4 py-2 fw-bold btn-pink-custom">Iniciar a descoberta</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/40.jpg"
+                     class="d-block w-100 object-fit-cover carousel-img-custom-2"
+                     alt="Equipe de mulheres garçonetes trabalhando no atendimento ao público">
+                <div class="container">
+                    <div class="carousel-caption text-start text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-5 text-shadow-custom">Nossa missão</h1>
+                        <p class="lead mb-2 text-shadow-custom text-white">
+                            Conheça a história do <strong class="text-white">Emprega</strong><span class="text-pink">Elas</span> e se apaixone também<br>
+                            pela nossa missão de inserir mulheres no mercado de trabalho.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/38.jpg"
+                     class="d-block w-100 object-fit-cover carousel-img-custom" alt="Mulheres em reunião em ambiente corporativo moderno">
+                <div class="container">
+                    <div class="carousel-caption text-start text-white pb-3">
+                        <h1 class="fw-bold text-shadow display-5 text-shadow-custom">Seu próximo passo</h1>
+                        <p class="lead mb-2 text-shadow-custom text-white">
+                            Com a ajuda do <strong class="text-white">Emprega</strong><span class="text-pink">Elas</span>, seus objetivos <br> ficam a apenas alguns passos de distância.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="pt-0 pb-1 text-center position-relative overflow-hidden section-nube-tabs">
+        <div class="container mb-2 mt-0 position-relative z-1">
+            <ul class="nav nav-tabs-nube justify-content-center " id="nubeTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="o-empregaelas-tab" data-bs-toggle="tab" data-bs-target="#o-empregaelas-pane"
+                            type="button" role="tab">
+                        O <strong>Emprega</strong><span class="text-pink">Elas</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link nav-link-custom" id="o-que-fazemos-tab" data-bs-toggle="tab"
+                            data-bs-target="#o-que-fazemos-pane" type="button" role="tab">
+                        O que fazemos & Estrutura
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link nav-link-custom" id="faq-tab" data-bs-toggle="tab"
+                            data-bs-target="#faq-pane" type="button" role="tab">
+                        Perguntas frequentes
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link nav-link-custom" id="contato-tab" data-bs-toggle="tab"
+                            data-bs-target="#contato-pane" type="button" role="tab">
+                        Contato
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="tab-content" id="nubeTabsContent">
+        <div class="tab-pane fade show active" id="o-empregaelas-pane" role="tabpanel">
+            <div class="container my-4 mw-850">
+                <div class="p-4 rounded-4 border border-secondary text-center box-purple-bg">
+                    <h3 class="fw-bold text-white mb-2 text-pink">Nossa plataforma</h3>
+                    <p class="text-light opacity-90 mb-0">
+                        O <strong>Emprega</strong><span class="text-pink">Elas</span> é uma startup voltada para promover a empregabilidade e o desenvolvimento profissional de mulheres em todo o Brasil. Atuamos integrando soluções de recrutamento inteligente, qualificação
+                        por cursos e pontes diretas com empresas que priorizam a diversidade e equidade de gênero.</p>
+                </div>
+            </div>
+            <div class="container px-4 py-4" id="icon-grid">
+                <h2 class="pb-1 border-bottom text-white fw-bold">Nossos valores</h2>
+                <div class=" border-bottom row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3">
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-people-fill text-pink flex-shrink-0 me-4 fs-3"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Foco na equidade</h4>
+                            <p class="small text-light opacity-75">
+                                Promovemos a inserção e ascensão de mulheres em todas as áreas do mercado.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-cpu-fill text-pink flex-shrink-0 me-4 fs-3"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Matching inteligente</h4>
+                            <p class="small text-light opacity-75">
+                                Algoritmos focados em competências sem vieses de recrutamento.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-shield-check flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Transparência</h4>
+                            <p class="small text-light opacity-75">
+                                Processos claros e feedbacks constantes para empresas e candidatas.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-journal-bookmark-fill flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Desenvolvimento</h4>
+                            <p class="small text-light opacity-75">
+                                Qualificação contínua através das nossas trilhas de aprendizado gratuitas.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-speedometer2 flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Agilidade</h4>
+                            <p class="small text-light opacity-75">
+                                Conexão rápida entre a vaga publicada e o perfil da candidata.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-heart-fill flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Acolhimento</h4>
+                            <p class="small text-light opacity-75">
+                                Ambiente seguro para jovens profissionais e mulheres em transição de carreira.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-geo-alt-fill flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Alcance nacional</h4>
+                            <p class="small text-light opacity-75">
+                                Oportunidades presenciais e remotas em todo o território brasileiro.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col d-flex align-items-start">
+                        <i class="bi bi-tools flex-shrink-0 me-4 fs-3 text-pink"></i>
+                        <div>
+                            <h4 class="fw-bold mb-1 fs-5 text-white">Suporte completo</h4>
+                            <p class="small text-light opacity-75">
+                                Ferramentas exclusivas para gerenciamento de vagas e currículos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="container mt-0 mb-0 pt-0">
+                <h3 class="pt-3 pb-0 text-white fw-bold mb-4 text-center">Histórias de sucesso</h3>
+                <div class="cube-slider-wrapper">
+                    <button class="cube-arrow" onclick="moveSlider(-310)">&#10094;</button>
+                    <div class="cube-slider-track" id="cubeSliderTrack">
+                        <div class="cube-card min-w-280">
+                            <span class="cube-card-badge">Tecnologia</span>
+                            <h3 class="cube-card-title">Ana Carolina</h3>
+                            <p class="cube-card-text">"Encontrei meu primeiro estágio via EmpregaElas. O suporte e a transparência fizeram toda a diferença."</p>
+                            <small class="text-white-50">Estagiária Frontend</small>
+                        </div>
+                        <div class="cube-card min-w-280">
+                            <span class="cube-card-badge">Gestão</span>
+                            <h3 class="cube-card-title">Mariana Souza</h3>
+                            <p class="cube-card-text">"As trilhas de aprendizado me ajudaram a atualizar meu currículo e conquistar uma vaga de supervisão."</p>
+                            <small class="text-white-50">Coordenadora operacional</small>
+                        </div>
+                        <div class="cube-card min-w-280">
+                            <span class="cube-card-badge">Marketing</span>
+                            <h3 class="cube-card-title">Beatriz Lima</h3>
+                            <p class="cube-card-text">"A empresa viu que salvei a vaga na dashboard e entrou em contato diretamente comigo!"</p>
+                            <small class="text-white-50">Analista digital</small>
+                        </div>
+                        <div class="cube-card min-w-280">
+                            <span class="cube-card-badge">Design UI/UX</span>
+                            <h3 class="cube-card-title">Jana Silva</h3>
+                            <p class="cube-card-text">"Através das trilhas disponibilizadas e sua estrutura, entendi que eu poderia as tornar isso objetivo profissional."</p>
+                            <small class="text-white-50">Designer de UI/UX - Tech</small>
+                        </div>
+                    </div>
+                    <button class="cube-arrow" onclick="moveSlider(310)">&#10095;</button>
+                </div>
+            </section>
+
+            <div class="container my-4 pt-3">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-white">Fundadoras</h2>
+                    <p class="text-light opacity-75 small">Lideranças por trás do <strong class="text-white">Emprega</strong><span class="text-pink">Elas</span></p>
+                </div>
+                <div class="row justify-content-center text-center g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-4 rounded-4 h-100 d-flex flex-column align-items-center justify-content-between box-founder">
+                            <div class="d-flex flex-column align-items-center">
+                                <img src="imgs/w.jpg" alt="Foto Wemilly Carvalho" class="rounded-circle mb-3 border border-3 img-founder">
+                                <h2 class="fw-bold text-white fs-4 mb-1">Wemilly Carvalho</h2>
+                                <p class="small fw-bold mb-2 text-pink">Co-fundadora & CTO</p>
+                                <p class="text-light opacity-75 small mb-3">
+                                    Estudante de Sistemas de Informação, responsável pela arquitetura tecnológica, plataforma de matching e desenvolvimento de sistemas.
+                                </p>
+                            </div>
+                            <a href="https://github.com/1999-milly" target="_blank" aria-label="LinkedIn da Co-fundadora" class="text-decoration-none text-pink">
+                                <i class="bi bi-linkedin fs-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-4 rounded-4 h-100 d-flex flex-column align-items-center justify-content-between box-founder">
+                            <div class="d-flex flex-column align-items-center">
+                                <img src="imgs/n.png" alt="Foto Co-fundadora" class="rounded-circle mb-3 border border-3 img-founder">
+                                <h2 class="fw-bold text-white fs-4 mb-1">Nara Pereira</h2>
+                                <p class="small fw-bold mb-2 text-pink">Co-fundadora & CEO</p>
+                                <p class="text-light opacity-75 small mb-3">
+                                    Estudante de Análise e Desenvolvimento de Sistemas, com foco em Front-end e liderando a expansão de parcerias corporativas e diversidade.
+                                </p>
+                            </div>
+                            <a href="https://github.com/narasantoss" target="_blank" aria-label="LinkedIn da Co-fundadora" class="text-decoration-none text-pink">
+                                <i class="bi bi-linkedin fs-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="o-que-fazemos-pane" role="tabpanel">
+            <div class="container my-4 mw-900">
+                <div class="p-4 rounded-4 mb-4 box-structure">
+                    <h3 class="fw-bold mb-3 text-pink">Estrutura da plataforma</h3>
+                    <p class="text-light opacity-90 small mb-3">
+                        O <strong>Emprega</strong><span class="text-pink">Elas</span> opera com uma infraestrutura digital dividida em três pilares estratégicos:
+                    </p>
+                    <ul class="text-light opacity-90 small ps-3 mb-0">
+                        <li class="mb-2"><strong class="text-cyan">Módulo de recrutamento & Seleção:</strong> Permite o cadastro simplificado de vagas e triagem rápida de currículos anexados.</li>
+                        <li class="mb-2"><strong class="text-cyan">Dashboard corporativo:</strong> Painel onde as empresas acompanham métricas de alcance das vagas e a lista de candidatas que salvaram a oportunidade.</li>
+                        <li><strong class="text-cyan">Portal de capacitação:</strong> Ecossistema com trilhas de cursos gratuitos focados em competências demandadas pelo mercado.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-4 box-structure">
+                    <h3 class="fw-bold mb-3 text-pink">Como atuamos com as <span class="text-white">candidatas</span></h3>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">1.</span> Acesso gratuito</h6>
+                                <p class="small text-light opacity-75 mb-0">A aplicação para vagas e acesso aos cursos são 100% livres de taxas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">2.</span> Salvar & Demonstrar interesse</h6>
+                                <p class="small text-light opacity-75 mb-0">Ao salvar a vaga, a candidata sinaliza seu perfil diretamente para o painel da empresa.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">3.</span> Anexo de currículo prático</h6>
+                                <p class="small text-light opacity-75 mb-0">Envio rápido do arquivo de currículo em PDF/Word dentro da própria plataforma.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mb-4">
+                        <a href="cadastro.html" class="btn fw-bold px-4 py-2 rounded-pill text-white btn-action-pink">
+                            Quero cadastrar-me
+                        </a>
+                    </div>
+                    <h3 class="fw-bold mb-3 text-pink">Como atuamos com as <span class="text-white">empresas</span></h3>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">1.</span> Publicação de vagas</h6>
+                                <p class="small text-light opacity-75 mb-0">Cadastro ágil de oportunidades de estágio, trainee e cargos efetivos.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">2.</span> Dashboard de interesses</h6>
+                                <p class="small text-light opacity-75 mb-0">Visualização em tempo real das candidatas que salvaram as vagas publicadas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 rounded-3 h-100 box-card-translucent">
+                                <h6 class="fw-bold text-white mb-2"><span class="text-pink">3.</span> Acesso aos currículos</h6>
+                                <p class="small text-light opacity-75 mb-0">Download e avaliação dos arquivos de currículo enviados pelas profissionais.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <a href="empresas.html" class="btn border-white fw-bold px-4 py-2 rounded-pill btn-company-custom">
+                            Quero cadastrar minha empresa
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="faq-pane" role="tabpanel">
+            <div class="container my-2 mw-650">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-white">Perguntas frequentes</h2>
+                    <p class="text-light opacity-75 small">Tudo o que você precisa saber antes de utilizar o EmpregaElas.</p>
+                </div>
+                <div class="faq-accordion faq-accordion-custom">
+                    <details>
+                        <summary>O que é o EmpregaElas?</summary>
+                        <div class="faq-answer">
+                            O <strong>Emprega</strong><span class="text-pink">Elas</span> é uma plataforma focada em aproximar candidatas das melhores oportunidades do mercado de trabalho, oferecendo vagas inclusivas, cursos gratuitos e ferramentas de gestão para empresas.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Quem pode se cadastrar como candidata?</summary>
+                        <div class="faq-answer">
+                            Todas as mulheres que buscam estágio, trainee, recolocação no mercado de trabalho ou oportunidades efetivas em diversos setores.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>A plataforma cobra alguma taxa das candidatas?</summary>
+                        <div class="faq-answer">
+                            Não! O cadastro, a busca por vagas, a aplicação com anexo de currículo e a realização dos cursos são 100% gratuitos para todas as usuárias.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Como funciona para as empresas publicarem vagas?</summary>
+                        <div class="faq-answer">
+                            A empresa realiza o cadastro corporativo, acessa o painel de gerenciamento e pode criar publicações de vagas, além de visualizar as candidatas que salvaram a oportunidade e baixar seus currículos.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>O que acontece quando clico em "Salvar" uma vaga?</summary>
+                        <div class="faq-answer">
+                            A vaga fica salva no seu painel pessoal para consulta rápida e, simultaneamente, seu perfil é listado no dashboard da empresa recrutadora indicando seu interesse na oportunidade.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Como faço para enviar meu currículo?</summary>
+                        <div class="faq-answer">
+                            Na página de vagas ou início, ao clicar no botão "Saber mais" da oportunidade desejada, abrirá uma janela com a opção de anexar seu arquivo de currículo (PDF ou Word) antes de confirmar a candidatura.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="contato-pane" role="tabpanel">
+            <div class="container my-4 mw-750">
+                <div class="rounded-4 shadow p-3 p-md-4 box-contact">
+                    <div class="text-center mb-2">
+                        <h2 class="fw-bold mb-1 text-white">Fale conosco</h2>
+                        <p class="text-light opacity-75 small mb-2">
+                            Preencha o formulário e nossa equipe entrará em contato em até 24 horas.
+                        </p>
+                    </div>
+                    <form action="#" method="POST">
+                        <div class="row g-3 mb-2">
+                            <div class="col-md-6">
+                                <label class="form-label text-white small mb-1">Nome completo <span class="text-pink">*</span></label>
+                                <input
+                                        type="text"
+                                        class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                        placeholder="Seu nome"
+                                        required
+                                />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-white small mb-1">E-mail corporativo <span class="text-pink">*</span></label>
+                                <input
+                                        type="email"
+                                        class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                        placeholder="voce@empresa.com.br"
+                                        required
+                                />
+                            </div>
+                        </div>
+                        <div class="row g-3 mb-2">
+                            <div class="col-md-6">
+                                <label class="form-label text-white small mb-1">Nome da empresa <span class="text-pink">*</span></label>
+                                <input
+                                        type="text"
+                                        class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                        placeholder="Sua empresa"
+                                        required
+                                />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-white small mb-1">Cargo</label>
+                                <input
+                                        type="text"
+                                        class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                        placeholder="Seu cargo"
+                                />
+                            </div>
+                        </div>
+                        <div class="mb-2">
+                            <label class="form-label text-white small mb-1">Telefone <span class="text-pink">*</span></label>
+                            <input
+                                    type="tel"
+                                    class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                    placeholder="(11) 9 0000-0000"
+                                    required
+                            />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white small mb-1">Mensagem <span class="text-pink">*</span></label>
+                            <textarea
+                                    class="form-control rounded-3 p-2 px-3 text-white input-form-custom"
+                                    rows="3"
+                                    placeholder="Descreva sua necessidade..."
+                                    required
+                            ></textarea>
+                        </div>
+                        <div class="d-flex justify-content-end">
+                            <button
+                                    type="submit"
+                                    class="btn btn-pink px-4 py-2 fw-bold rounded-3 text-uppercase btn-submit-custom"
+                            >
+                                Enviar mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script
+        async
+        src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js"
+        integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D"
+        crossorigin="anonymous"
+        class="astro-vvvwv3sm"></script>
+
+<div class="b-example-divider"></div>
+
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+    <div class="me-auto footer-col-max-width">
+        <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+            <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+        </a>
+        <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+        <div class="d-flex gap-3 fs-5">
+            <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+        </div>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para candidatos</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+            <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para empresas</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Institucional</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+            <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+            <li class="nav-item mb-1"><a href="quem.html#contato-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+        </ul>
+    </div>
+    <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+        <div class="text-white-50 small">
+            <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+        </div>
+        <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>

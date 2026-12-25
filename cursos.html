@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>Cursos</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/masonry/"/>
+    <script src="js/color-modes.js"></script>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js"></script>
+</head>
+<body>
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="index.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <div class="collapse navbar-collapse align-items-center" id="navbarCollapse">
+                <ul class="navbar-nav me-auto d-flex align-items-center ms-md-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vagas.html">Vagas de emprego</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html">Para empresas</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="cursos.html">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quem.html">Quem somos</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3 ms-auto mt-3 mt-md-0">
+                    <a href="cadastro.html" class="btn btn-pink">Entrar</a>
+                    <a href="cadastro.html" class="btn btn-outline-custom">Cadastrar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container py-4">
+    <section class="container mb-0 max-w-800">
+        <div class="search-cate-box d-flex align-items-center mb-3">
+            <span class="me-2 text-muted">🔍</span>
+            <input type="text" id="inputBuscaCurso" class="search-cate-input" placeholder="Digite a trilha ou curso que você procura..." onkeyup="filtrarCursos()">
+            <button type="button" class="search-cate-btn" onclick="filtrarCursos()">Achar curso</button>
+        </div>
+        <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <button class="filter-pill active" onclick="filtrarCategoria('Todos', this)">Todos</button>
+            <button class="filter-pill" onclick="filtrarCategoria('Gestão e Negócios', this)">Gestão e negócios</button>
+            <button class="filter-pill" onclick="filtrarCategoria('Vendas e Atendimento', this)">Vendas e atendimento</button>
+            <button class="filter-pill" onclick="filtrarCategoria('Saúde e Bem-estar', this)">Saúde e bem-estar</button>
+            <button class="filter-pill" onclick="filtrarCategoria('Tecnologia', this)">Tecnologia</button>
+        </div>
+    </section>
+    <section class="container mb-0">
+        <h2 class="text-white fw-bold mb-0 text-center mt-5">Trilhas de aprendizagem em destaque</h2>
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-1 pb-0 my-0 border-bottom border-secondary">
+            <h5 class="fw-bold m-0 text-white">
+                <span id="contadorCursos" class="numero-destaque">0</span> trilhas para você
+            </h5>
+        </div>
+
+        <div class="cube-slider-wrapper">
+            <button class="cube-arrow" onclick="moveSlider(-310)">&#10094;</button>
+            <div class="cube-slider-track" id="cubeSliderTrack">
+                <div class="cube-card" data-category="Gestão e Negócios">
+                    <span class="cube-card-badge">Gestão e Negócios</span>
+                    <h3 class="cube-card-title">Trilha: Empreendedorismo e gestão financeira</h3>
+                    <p class="cube-card-text">Planejamento estratégico, precificação, controle de caixa e formalização de novos negócios.</p>
+                    <a href="https://sebrae.com.br/sites/PortalSebrae/cursosonline" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Vendas e Atendimento">
+                    <span class="cube-card-badge">Vendas e Atendimento</span>
+                    <h3 class="cube-card-title">Trilha: Excelência em vendas e atendimento</h3>
+                    <p class="cube-card-text">Técnicas de comunicação assertiva, negociação, fidelização e pós-venda humanizado.</p>
+                    <a href="https://www.ev.org.br/cursos/atendimento-ao-publico" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Gestão e Negócios">
+                    <span class="cube-card-badge">Gestão e Negócios</span>
+                    <h3 class="cube-card-title">Trilha: Liderança feminina e comunicação</h3>
+                    <p class="cube-card-text">Desenvolvimento de postura executiva, inteligência emocional e liderança de equipes.</p>
+                    <a href="https://www.coursera.org/courses?query=lideran%C3%A7a" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Saúde e Bem-estar">
+                    <span class="cube-card-badge">Saúde e Bem-estar</span>
+                    <h3 class="cube-card-title">Trilha: Auxiliar de cuidados e acolhimento</h3>
+                    <p class="cube-card-text">Capacitação em rotinas de cuidados da saúde preventiva, idosos e assistência comunitária.</p>
+                    <a href="https://www.ev.org.br/" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+                <div class="cube-card" data-category="Tecnologia">
+                    <span class="cube-card-badge">Tecnologia</span>
+                    <h3 class="cube-card-title">Trilha: Marketing digital e redes sociais</h3>
+                    <p class="cube-card-text">Produção de conteúdo, branding, criação de anúncios e estratégias de engajamento online.</p>
+                    <a href="https://skillshop.exceedlms.com/student/catalog/browse" target="_blank" class="cube-card-btn fw-bold">Saiba mais</a>
+                </div>
+            </div>
+            <button class="cube-arrow" onclick="moveSlider(310)">&#10095;</button>
+        </div>
+    </section>
+    <section class="container my-4">
+        <div class="trilha-container">
+            <div class="row align-items-center justify-content-center g-4">
+                <div class="col-lg-4 text-lg-start text-center">
+                    <span class="text-uppercase small fw-bold text-pink" id="trilhaSubtitulo">Trilha de aprendizagem recomendada</span>
+                    <h3 class="fw-bold text-white my-2" id="trilhaTitulo">Trilha de empreendedorismo e gestão financeira</h3>
+                    <p class="text-light small opacity-75" id="trilhaDescricao">
+                        Formação essencial para mulheres que desejam estruturar negócios próprios, prestar serviços autônomos ou conquistar cargos de gestão.
+                    </p>
+                    <div class="d-flex align-items-center justify-content-lg-start justify-content-center gap-3 text-light small mt-3">
+                        <span>📖 <strong id="trilhaCursosQtd">2 Módulos</strong></span>
+                        <span>⏱️ <strong>35 horas</strong></span>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-3 justify-content-center" id="trilhaCardsGrid">
+                        <div class="col-md-6">
+                            <div class="trilha-card-item p-3">
+                                <span class="badge bg-pink text-white mb-2 badge-pink-bg">Módulo 1 de 2</span>
+                                <h5 class="fw-bold fs-6">Planejamento e orçamento pessoal</h5>
+                                <p class="small mb-2">Fundamentos de finanças, precificação de serviços e fluxo de caixa.</p>
+                                <div class="small">⏱️ 10h • Trilha</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="trilha-card-item p-3">
+                                <span class="badge bg-pink text-white mb-2 badge-pink-bg">Módulo 2 de 2</span>
+                                <h5 class="fw-bold fs-6">Técnicas de vendas e negociação</h5>
+                                <p class="small mb-2">Aprenda a fechar contratos, negociar com clientes e fidelizar seu público.</p>
+                                <div class="small">⏱️ 15h • Trilha</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script
+        src="js/bootstrap.bundle.min.js"
+        class="astro-vvvwv3sm"
+></script>
+<script
+        async
+        src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js"
+        integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D"
+        crossorigin="anonymous"
+        class="astro-vvvwv3sm"></script>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+    <div class="me-auto footer-brand-container">
+        <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+            <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+        </a>
+        <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+        <div class="d-flex gap-3 fs-5">
+            <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+        </div>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para candidatos</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+            <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para empresas</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Institucional</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+            <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+            <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+        </ul>
+    </div>
+    <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+        <div class="text-white-50 small">
+            <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+        </div>
+        <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>

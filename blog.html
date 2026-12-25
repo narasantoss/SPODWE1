@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="auto">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Blog EmpregaElas" />
+    <title>Blog</title>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script src="scripts.js" defer></script>
+</head>
+<body class="mad">
+<header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-custom d-flex align-items-center gap-2 m-0" href="index.html">
+                <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img">
+                <span class="logo-text"><strong>EMPREGA</strong><span>ELAS</span></span>
+            </a>
+            <div class="collapse navbar-collapse align-items-center" id="navbarCollapse">
+                <ul class="navbar-nav me-auto d-flex align-items-center ms-md-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="vagas.html">Vagas de emprego</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html">Para empresas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quem.html">Quem somos</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3 ms-auto mt-3 mt-md-0">
+                    <a href="cadastro.html" class="btn btn-pink">Entrar</a>
+                    <a href="cadastro.html" class="btn btn-outline-custom">Cadastrar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container">
+    <div class="p-0 p-md-0 mb-4 rounded text-body-emphasis bg-body-secondary hero-blog-banner d-flex align-items-center">
+        <div class="col-lg-6 ms-auto p-4 rounded-4 shadow-lg hero-blog-card">
+            <h1 class="display-7 fw-bold text-white mb-3">
+                Sobre o blog...
+            </h1>
+            <p class="lead text-light opacity-90 my-3 fs-11">
+                Confira matérias sobre carreira, tecnologia e desenvolvimento profissional para impulsionar sua jornada. Sustentado
+                por parceiras da iniciativa, o blog mantém-se atento às principais novidades no mercado de
+                trabalho buscando mantê-las cada vez mais atualizadas.
+            </p>
+            <p class="text-end lead mb-0">
+                <a href="#post1" class="btn btn-pink px-4 py-2 fw-bold btn-pink-custom">Ler artigos</a>
+            </p>
+        </div>
+    </div>
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="row g-0 rounded overflow-hidden flex-md-row mb-4 shadow-sm position-relative blog-card-box">
+                <div class="col p-3 d-flex flex-column position-static">
+                    <strong class="d-inline-block mb-2 text-pink">Carreiras e oportunidades</strong>
+                    <h3 class="mb-1 text-white fw-bold fs-4">Transição de carreira sem segredos</h3>
+                    <div class="mb-2 text-light opacity-50 small">22 de Outubro, 2026</div>
+                    <p class="card-text mb-2 text-light opacity-75 small">
+                        Entenda como migrar de área profissional em qualquer idade com planejamento estratégico e foco no mercado.
+                    </p>
+                    <hr class="my-2 hr-pink" />
+                    <a href="#post1" class="stretched-link text-decoration-none fw-bold mt-auto d-inline-flex align-items-center gap-1 text-pink">
+                        <span>Continue lendo</span>
+                        <i class="bi bi-arrow-right lh-1 icon-arrow-small"></i>
+                    </a>
+                </div>
+                <div class="col-auto d-none d-lg-block">
+                    <img src="imgs/14.jpg" alt="Thumbnail 2" width="300" height="200" class="img-thumbnail-cover">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="row g-0 rounded overflow-hidden flex-md-row mb-4 shadow-sm position-relative blog-card-box">
+                <div class="col p-3 d-flex flex-column position-static">
+                    <strong class="d-inline-block mb-2 text-pink">Legislação e direitos</strong>
+                    <h3 class="mb-1 text-white fw-bold fs-4">Transparência salarial e equidade</h3>
+                    <div class="mb-2 text-light opacity-50 small">18 de Outubro, 2026</div>
+                    <p class="card-text mb-2 text-light opacity-75 small">
+                        O impacto prático da Lei 14.611 e a busca por igualdade de remuneração nas empresas brasileiras.
+                    </p>
+                    <hr class="my-2 hr-pink" />
+                    <a href="#post2" class="stretched-link text-decoration-none fw-bold mt-auto d-inline-flex align-items-center gap-1 text-pink">
+                        <span>Continue lendo</span>
+                        <i class="bi bi-arrow-right lh-1 icon-arrow-small"></i>
+                    </a>
+                </div>
+                <div class="col-auto d-none d-lg-block">
+                    <img src="imgs/1.jpg" alt="Thumbnail 1" width="300" height="150" class="img-thumbnail-cover">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row g-5">
+        <div class="col-md-8">
+            <h3 class="pb-4 mb-3 fst-italic border-bottom border-pink-light text-pink">
+                Comunidade <strong class="text-white">Emprega</strong>Elas
+            </h3>
+            <article class="blog-post mb-5" id="post1">
+                <h2 class="display-6 fw-bold text-white mb-2">Transição de carreira sem segredos: como mudar de área em qualquer idade</h2>
+                <p class="blog-post-meta text-light opacity-75">
+                    22 de Outubro, 2026 por <a href="https://github.com/1999-milly" target="_blank" class="text-pink">Wemilly Carvalho</a>
+                </p>
+                <p class="text-light">
+                    Mudar de ramo profissional é um movimento cada vez mais frequente entre mulheres que buscam melhor remuneração, flexibilidade ou simples realização pessoal. No Brasil, embora representem a maior parcela da população com ensino superior completo, as mulheres ainda enfrentam menor taxa de ocupação em comparação aos homens. O primeiro passo para uma migração bem-sucedida envolve mapear competências transferíveis — como gestão de projetos, liderança interpessoal e negociação — e direcioná-las a setores em forte expansão no mercado de trabalho, a exemplo dos serviços, logística, comércio e saúde.
+                </p>
+                <p class="text-light">
+                    Para superar as barreiras de entrada em novas áreas, o constante aprimoramento técnico e o planejamento financeiro são essenciais. Cursos de curta duração, qualificações executivas e certificações setoriais permitem validar o perfil profissional sem exigir longas pausas na geração de renda. Além disso, buscar empresas com políticas transparentes de contratação e planos de carreiras claros auxilia a garantir um reposicionamento justo, mitigando perdas salariais no momento da transição.
+                </p>
+                <p class="text-light">
+                    Abaixo, apresento-lhes os dados do Instituto Brasileiro de Geografia e Estatística (IBGE) que ilustram o panorama atual da participação feminina no mercado de trabalho, fundamentando a importância do planejamento contínuo de carreira:
+                </p>
+                <div class="table-responsive">
+                    <table class="table table-bordered my-3 table-custom-purple">
+                        <thead>
+                        <tr>
+                            <th class="text-pink">Indicador de mercado</th>
+                            <th class="text-pink">Proporção feminina</th>
+                            <th class="text-pink">Proporção masculina</th>
+                        </tr>
+                        </thead>
+                        <tbody data-tabela="post1">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-2 my-2 rounded box-source-citation">
+                    <small class="text-light opacity-75">
+                        <strong>Fonte:</strong> INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). <strong>Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua)</strong>: Mulheres no mercado de trabalho. Rio de Janeiro: IBGE, 2024-2025. Disponível em: &lt;https://www.ibge.gov.br&gt;. Acesso em: 19 out. 2026.
+                    </small>
+                </div>
+            </article>
+            <hr class="my-3 hr-pink" />
+            <article class="blog-post mb-3" id="post2">
+                <h2 class="display-6 fw-bold text-white mb-2">Transparência salarial e equidade: o impacto da Lei 14.611 nas trabalhadoras</h2>
+                <p class="blog-post-meta text-light opacity-75">
+                    18 de Outubro, 2026 por <a href="http://github.com/narasantoss" target="_blank" class="text-pink">Nara Pereira</a>
+                </p>
+                <p class="text-light">
+                    A busca pela equidade remuneratória ganhou respaldo jurídico crucial no Brasil com a consolidação da Lei nº 14.611/2023, que obriga empresas com 100 ou mais empregados a publicarem relatórios periódicos de transparência salarial. Levantamentos oficiais demonstram que, em média, as trabalhadoras brasileiras recebem cerca de 78,6% do rendimento dos homens, com lacunas ainda mais acentuadas em cargos de gestão e em setores como comércio e serviços. A exigência de transparência visa expor essas distorções e incentivar planos corporativos de correção.
+                </p>
+                <p class="text-light">
+                    Além da equiparação de remuneração, as novas regulamentações impulsionaram a adoção de benefícios que favorecem a permanência da mulher no emprego. Entre as medidas mais eficazes destacam-se os regimes flexíveis de trabalho, a ampliação do auxílio-creche e o suporte aos encargos familiares, que historicamente recaem sobre a população feminina. O conhecimento dos direitos trabalhistas e o acompanhamento das métricas de igualdade nas empresas são ferramentas cruciais para que as profissionais demandem condições justas e equitativas de desenvolvimento.
+                </p>
+                <p class="text-light">
+                    Confira a comparação de rendimentos e a oferta de políticas de flexibilidade entre os principais setores econômicos, segundo dados do Ministério do Trabalho e Emprego:
+                </p>
+                <div class="table-responsive">
+                    <table class="table table-bordered my-3 table-custom-purple">
+                        <thead>
+                        <tr>
+                            <th class="text-pink">Setor econômico</th>
+                            <th class="text-pink">Razão salarial (feminino vs. masculino)</th>
+                            <th class="text-pink">Oferta de jornada flexível</th>
+                        </tr>
+                        </thead>
+                        <tbody data-tabela="post2">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-3 my-3 rounded box-source-citation">
+                    <small class="text-light opacity-75">
+                        <strong>Fonte:</strong> BRASIL. Ministério do Trabalho e Emprego (MTE); Ministério das Mulheres. <strong>Relatório Nacional de Transparência Salarial e Criteriosa de Remuneração entre Mulheres e Homens</strong>. Brasília: MTE, 2024. Disponível em: &lt;https://www.gov.br/trabalho-e-emprego&gt;. Acesso em: 19 out. 2026.
+                    </small>
+                </div>
+            </article>
+            <hr class="my-4 hr-pink" />
+            <article class="blog-post mb-5" id="post3">
+                <h2 class="display-6 fw-bold text-white mb-2">Empreendedorismo como caminho para a autonomia financeira</h2>
+                <p class="blog-post-meta text-light opacity-75">
+                    12 de Outubro, 2026 por <a href="http://github.com/narasantoss" target="_blank" class="text-pink">Nara Pereira</a>
+                </p>
+                <p class="text-light">
+                    O empreendedorismo é uma das principais alavancas de inclusão produtiva e independência econômica para as mulheres no Brasil. Milhões de brasileiras lideram negócios próprios, atuando principalmente como Microempreendedoras Individuais (MEI) em segmentos como beleza, vestuário, alimentação, consultoria e serviços especializados. A formalização através do MEI possibilita a inserção no sistema previdenciário, acesso a direitos maternidade e a oportunidade de emitir notas fiscais para atender grandes contratantes.
+                </p>
+                <p class="text-light">
+                    Apesar da expressiva representatividade, as empreendedoras ainda enfrentam desafios estruturais, como a dificuldade de obtenção de crédito bancário formal em condições idênticas às concedidas aos homens. Para garantir a sustentabilidade do negócio, a capacitação em gestão financeira, precificação e estratégias de vendas digitais torna-se indispensável. Fortalecer redes locais de clientes e fornecedoras estimula uma cadeia econômica colaborativa que acelera a autonomia financeira familiar e impulsiona a economia regional.
+                </p>
+                <p class="text-light">
+                    Abaixo, veja a distribuição do perfil dos empreendimentos femininos no país e suas principais motivações de abertura, com base nos estudos do Sebrae:
+                </p>
+                <div class="table-responsive">
+                    <table class="table table-bordered my-3 table-custom-purple">
+                        <thead>
+                        <tr>
+                            <th class="text-pink">Perfis empreendedores femininos</th>
+                            <th class="text-pink">Total (%) </th>
+                            <th class="text-pink">Principal motivação para abertura</th>
+                        </tr>
+                        </thead>
+                        <tbody data-tabela="post3">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-3 my-3 rounded box-source-citation">
+                    <small class="text-light opacity-75">
+                        <strong>Fonte:</strong> SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). <strong>Atlas do Empreendedorismo Feminino no Brasil</strong>. Brasília: Sebrae, 2023-2024. Disponível em: &lt;https://www.sebrae.com.br&gt;. Acesso em: 19 out. 2026.
+                    </small>
+                </div>
+            </article>
+            <hr class="my-3 hr-pink" />
+            <article class="blog-post mb-3" id="post4">
+                <h2 class="display-6 fw-bold text-white mb-3">Superando obstáculos na ascensão a cargos de liderança</h2>
+                <p class="blog-post-meta text-light opacity-75">
+                    05 de Outubro, 2026 por <a href="https://github.com/1999-milly" target="_blank" class="text-pink">Wemilly Carvalho</a>
+                </p>
+                <p class="text-light">
+                    Embora apresentem maiores índices de escolaridade formal, as mulheres enfrentam um afunilamento visível no avanço de suas carreiras executivas, fenômeno associado a vieses institucionais e ao acúmulo da jornada dupla. A presença feminina é numerosa nas bases operacionais e em funções administrativas, porém cai de forma expressiva em cargos de gerência sênior, diretoria e conselhos de administração. A implementação de metas formais de diversidade nas corporações tem se mostrado fundamental para reverter essa disparidade.
+                </p>
+                <p class="text-light">
+                    Para acelerar essa trajetória de ascensão, programas de mentoria, liderança inclusiva e patrocínio executivo desempenham papel central nas empresas. Paralelamente, o desenvolvimento de habilidades estratégicas de negociação, comunicação de alto impacto e governança corporativa capacita as profissionais a ocuparem espaços de tomada de decisão. Empresas que promovem ativamente a diversidade em seus quadros diretivos registram ganhos comprovados em inovação, retenção de talentos e desempenho financeiro.
+                </p>
+                <p class="text-light">
+                    A tabela a seguir demonstra a distribuição da ocupação de cargos corporativos por nível hierárquico no mercado brasileiro:
+                </p>
+                <div class="table-responsive">
+                    <table class="table table-bordered my-3 table-custom-purple">
+                        <thead>
+                        <tr>
+                            <th class="text-pink">Nível hierárquico corporativo</th>
+                            <th class="text-pink">Ocupação feminina (%)</th>
+                            <th class="text-pink">Ocupação masculina (%)</th>
+                        </tr>
+                        </thead>
+                        <tbody data-tabela="post4">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-3 my-3 rounded box-source-citation">
+                    <small class="text-light opacity-75">
+                        <strong>Fonte:</strong> INSTITUTO DE PESQUISA ECONÔMICA APLICADA (IPEA). <strong>Mulheres na liderança corporativa: desafios e oportunidades</strong>. Brasília: IPEA, 2024. Disponível em: &lt;https://www.ipea.gov.br&gt;. Acesso em: 19 out. 2026.
+                    </small>
+                </div>
+            </article>
+            <div class="p-4 rounded-4 my-4 box-newsletter-publish">
+                <h4 class="fw-bold text-white mb-2">Quer publicar seu artigo no nosso blog?</h4>
+                <p class="text-light opacity-75 small mb-3">
+                    Digite seu e-mail abaixo. Nossa equipe entrará em contato para que você possa enviar seu texto sobre empregabilidade e carreira feminina!
+                </p>
+                <form action="#" method="POST" class="d-flex gap-2 flex-column flex-sm-row">
+                    <input type="email" class="form-control input-email-custom" placeholder="Seu melhor e-mail aqui..." required/>
+                    <button type="submit" class="btn btn-pink px-4 py-2 fw-bold text-nowrap btn-pink-custom">
+                        Quero publicar
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="position-sticky sidebar-sticky-top">
+                <div class="p-3 rounded-4 sidebar-box mb-3 text-center mx-auto box-sidebar">
+                    <h4 class="fst-italic mb-2 text-pink">Arquivos</h4>
+                    <ul class="list-unstyled mb-0 d-inline-block text-start">
+                        <li class="mb-0">
+                            <a href="#post1" class="text-white text-decoration-none">
+                                <span class="text-pink fw-bold">&rsaquo;</span> <strong>Outubro 2026</strong>
+                            </a>
+                        </li>
+                    </ul>
+                    <hr class="hr-pink hr-spacing">
+                    <h4 class="fst-italic mb-2 text-pink">Redes sociais</h4>
+                    <div class="d-flex justify-content-center align-items-center gap-2">
+                        <a href="https://www.instagram.com" target="_blank" class="btn-social-icon" aria-label="Google">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com" class="btn-social-icon" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://github.com/1999-milly/SPODWE1" class="btn-social-icon" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                    <hr class="hr-pink hr-spacing">
+                    <h4 class="fst-italic mb-0 text-pink">Para relaxar:</h4>
+                    <audio id="musicaFundo" src="song/lofiagain.ogg" loop></audio>
+                    <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                        <button id="btnSom" class="btn p-0 border-0 bg-transparent text-white d-flex align-items-center justify-content-center" type="button" aria-label="Ligar ou desligar som">
+                            <i id="imgSom" class="bi bi-volume-up-fill fs-4 text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<div class="b-example-divider"></div>
+<footer class="container d-flex flex-wrap justify-content-start gap-4 py-3 my-3 border-top text-light">
+    <div class="me-auto footer-brand-container">
+        <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <img src="imgs/logo.png" alt="Logotipo EmpregaElas" class="logo-img-home me-2">
+            <span class="logo-text fs-5"><strong class="text-pink">EMPREGA</strong><span class="text-white">ELAS</span></span>
+        </a>
+        <p class="text-white-50 small mb-3">Conectando mulheres e seus talentos às melhores oportunidades do Brasil.</p>
+        <div class="d-flex gap-3 fs-5">
+            <a href="#" class="text-white-50"><i class="bi bi-linkedin text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-instagram text-pink"></i></a>
+            <a href="#" class="text-white-50"><i class="bi bi-facebook text-pink"></i></a>
+        </div>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para candidatos</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="vagas.html" class="nav-link p-0 text-white-50 small">Buscar vagas</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Meu perfil</a></li>
+            <li class="nav-item mb-1"><a href="entrar.html" class="nav-link p-0 text-white-50 small">Minhas vagas</a></li>
+            <li class="nav-item mb-1"><a href="cursos.html" class="nav-link p-0 text-white-50 small">Cursos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Para empresas</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Publicar vaga</a></li>
+            <li class="nav-item mb-1"><a href="empresas.html" class="nav-link p-0 text-white-50 small">Buscar talentos</a></li>
+        </ul>
+    </div>
+    <div class="col-auto">
+        <h6 class="fw-bold text-pink">Institucional</h6>
+        <ul class="nav flex-column">
+            <li class="nav-item mb-1"><a href="quem.html" class="nav-link p-0 text-white-50 small">Quem somos</a></li>
+            <li class="nav-item mb-1"><a href="blog.html" class="nav-link p-0 text-white-50 small">Blog</a></li>
+            <li class="nav-item mb-1"><a href="quem.html#faq-pane" class="nav-link p-0 text-white-50 small">FAQ</a></li>
+        </ul>
+    </div>
+    <div class="w-100 d-flex flex-column flex-sm-row justify-content-between pt-2 mt-2 border-top">
+        <div class="text-white-50 small">
+            <p class="mb-0">&copy; 2026 EmpregaELAS. Todos os direitos reservados. CNPJ: 01.001.010/0110-11</p>
+        </div>
+        <ul class="list-unstyled d-flex gap-3 mt-2 mt-sm-0 mb-0">
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Privacidade</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Termos de Uso</a></li>
+            <li><a href="https://eppg.fgv.br/sites/default/files/teste.pdf" class="text-white-50 text-decoration-none small">Cookies</a></li>
+        </ul>
+    </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
